@@ -22,7 +22,7 @@
 1. **查重与归类**：先查已有主题和论文链接；已有 Note 优先原位更新。
 2. **建立草稿**：使用对应模板；保留原始来源，关键术语使用英文。
 3. **核读与整理**：解释机制、具体例子、Insight 和 Method；区分论文结论、自己的判断与实际验证。
-4. **检查与发布**：本地检查后提交；GitHub Actions 从源码重新构建，检查全部通过后部署，失败时保留上一次成功发布的网站。
+4. **检查与发布**：本地检查后提交；GitHub Actions 从源码重新构建，检查全部通过且已开启公开发布时部署。
 
 Node.js 22.13+：
 
@@ -44,7 +44,7 @@ npm run check
 
 这个命令执行静态构建、TypeScript 检查和导出检查，涵盖四栏导航、内部链接、论文目录与下载一致性、旧路径跳转。修改 Markdown 后可单独运行 `npm run content`；新增路由后重启本地预览。
 
-`.github/workflows/pages.yml` 在 PR 和 main 上运行检查，只有 main 的成功构建会部署。GitHub Pages 的发布来源使用 **GitHub Actions**。`docs/` 是本地导出快照，CI 会从源码重新构建，不要手动修改生成文件。
+`.github/workflows/pages.yml` 在 PR 和 main 上运行检查，默认只构建和检查。要恢复对外发布，在仓库 Settings → Secrets and variables → Actions → Variables 中将仓库变量 `PUBLISH_PAGES` 设为 `true`，再从 main 手动运行工作流。GitHub Pages 的发布来源使用 **GitHub Actions**。`docs/` 是本地导出快照，CI 会从源码重新构建，不要手动修改生成文件。
 
 ## 文献专题的数据来源
 
@@ -60,4 +60,4 @@ npm run check
 
 Paper 栏的日报按 arXiv 公告日期归档在 `/papers/daily/`，RSS 位于 `/papers/daily/feed.xml`。在 `content/data/daily-paper-topics.json` 维护分类和英文短语。标题命中优先，普通匹配使用标题与 Abstract，contextual 词需要视觉或多模态语境。每期最多五篇，优先覆盖不同方向。自动条目引用 Abstract 节选，条目的可选 `note` 字段可保存人工整理的中文阅读提示。
 
-GitHub Actions 每天 06:27 UTC（新加坡 14:27）读取官方 RSS，录入 new / cross 公告，以 arXiv ID 去重。重复日期或无匹配时保留此前归档。最新数据保存在 `content/daily-papers/YYYY-MM-DD.json`，同一条 workflow 随后从已保存的 commit 构建、检查并部署。也可从 Actions 手动运行 **Check and publish site** 并勾选 **collect_papers**。本地采集用 `python3 scripts/collect-daily-papers.py`，重放保存的 RSS 用 `--feed-file FILE`。
+GitHub Actions 每天 06:27 UTC（新加坡 14:27）读取官方 RSS，录入 new / cross 公告，以 arXiv ID 去重。重复日期或无匹配时保留此前归档。最新数据保存在 `content/daily-papers/YYYY-MM-DD.json`，同一条 workflow 随后从已保存的 commit 构建并检查，开启公开发布时再部署。也可从 Actions 手动运行 **Check and publish site** 并勾选 **collect_papers**。本地采集用 `python3 scripts/collect-daily-papers.py`，重放保存的 RSS 用 `--feed-file FILE`。
