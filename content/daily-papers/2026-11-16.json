@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-16",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2611.18053",
+      "version": 1,
+      "title": "InfiHall-Bench: A Benchmark for Hallucination Evaluation in Autoregressive Text-to-Image Generation",
+      "topic": "creation",
+      "matched": [
+        "image generation",
+        "text-to-image generation"
+      ],
+      "excerpt": "We introduce InfiHall-Bench, a controlled benchmark of 411 prompts constructed by systematically composing five foundational and visually verifiable skills: attribute binding, spatial relation, action…"
+    },
+    {
+      "id": "2611.18096",
+      "version": 1,
+      "title": "VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "large vision-language model",
+        "LVLM"
+      ],
+      "excerpt": "We propose VEPO(Visual Evidence-guided Preference Optimization), a training-time method that transfers reliable visual grounding from English to other languages without external models."
+    },
+    {
+      "id": "2611.17708",
+      "version": 1,
+      "title": "QCAP-VQA: Question-Conditioned Capped Prior-Mass Supervision for Medical Visual Question Answering",
+      "topic": "understanding",
+      "matched": [
+        "visual question answering"
+      ],
+      "excerpt": "We present QCAP-VQA, which supervises a subset of cross-attention heads with a question-conditioned prior built from ranked segmentation proposals."
+    },
+    {
+      "id": "2611.17966",
+      "version": 1,
+      "title": "From Images to Grounded Edits: A Real-World Benchmark for Chinese Grammatical Error Correction in Handwritten Essays",
+      "topic": "perception",
+      "matched": [
+        "visual perception",
+        "visual grounding"
+      ],
+      "excerpt": "To bridge this gap, we introduce Grounded Chinese Grammatical Error Correction (G-CGEC), an image-to-grounded-edit task requiring systems to predict both corrections and their positions…"
+    },
+    {
+      "id": "2611.17797",
+      "version": 1,
+      "title": "Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding",
+      "topic": "harness",
+      "matched": [
+        "visual tool use"
+      ],
+      "excerpt": "To overcome these constraints, we introduce the Vision-as-a-Tool (VaaT) paradigm."
+    }
+  ]
+}
