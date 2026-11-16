@@ -80,7 +80,7 @@ assert.ok(sitemap.includes('/about/'));
 assert.ok(sitemap.includes('/papers/agent-tool-use-2026/explorer/'));
 assert.ok(!sitemap.includes('/notes/agent-tool-use-2026/'));
 assert.ok(
-  !sitemap.includes('<loc>https://boran002.github.io/agent-tool-use-2026/'),
+  !sitemap.includes('<loc>https://rivenzhang01.github.io/agent-tool-use-2026/'),
 );
 async function htmlFiles(path) {
   const files = [];
@@ -139,11 +139,11 @@ for (const file of await htmlFiles('docs')) {
     }
   }
   assert.ok(
-    !html.includes('https://github.com/BORAN002/agent-tool-use-2026'),
+    !html.includes('https://github.com/RivenZhang01/agent-tool-use-2026'),
     'Stale repository link in ' + file,
   );
   assert.ok(
-    !html.includes('https://boran002.github.io/agent-tool-use-2026/'),
+    !html.includes('https://rivenzhang01.github.io/agent-tool-use-2026/'),
     'Stale explorer link in ' + file,
   );
   for (const match of html

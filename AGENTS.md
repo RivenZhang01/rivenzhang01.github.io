@@ -1,6 +1,6 @@
 # Site maintenance
 
-This repository publishes https://boran002.github.io/. Preserve the static site, clear headings, and comfortable reading spacing. Readability comes first. The current visual direction is a light cream / apricot star field with restrained gold stars, dark brown text, and terracotta links. Keep reading panels opaque so background effects never cross the prose. The site covers multiple topics; do not frame the whole site as Agent content. Do not add a personal name or biography without supplied content.
+This repository publishes https://rivenzhang01.github.io/. Preserve the static site, clear headings, and comfortable reading spacing. Readability comes first. The current visual direction is a light cream / apricot star field with restrained gold stars, dark brown text, and terracotta links. Keep reading panels opaque so background effects never cross the prose. The site covers multiple topics; do not frame the whole site as Agent content. Do not add a personal name or biography without supplied content.
 
 ## Classify before writing
 

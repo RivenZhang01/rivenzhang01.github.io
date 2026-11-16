@@ -18,7 +18,7 @@ export function siteHeader(active = 'papers') {
 }
 
 export function siteFooter() {
-  return `<footer class="site-footer"><div><p class="footer-title">学习 · 实践 · 阅读</p><p>Insight &amp; Method</p></div><nav aria-label="页脚导航">${navigation.map(([path, title]) => `<a href="/${path}/">${title}</a>`).join('')}</nav><div class="footer-tools"><button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false" aria-label="开启背景动效" disabled><span class="motion-icon" aria-hidden="true">✳</span><span data-motion-label>静态</span></button><a href="https://github.com/BORAN002/boran002.github.io">GitHub ↗</a></div></footer>`;
+  return `<footer class="site-footer"><div><p class="footer-title">学习 · 实践 · 阅读</p><p>Insight &amp; Method</p></div><nav aria-label="页脚导航">${navigation.map(([path, title]) => `<a href="/${path}/">${title}</a>`).join('')}</nav><div class="footer-tools"><button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false" aria-label="开启背景动效" disabled><span class="motion-icon" aria-hidden="true">✳</span><span data-motion-label>静态</span></button><a href="https://github.com/RivenZhang01/rivenzhang01.github.io">GitHub ↗</a></div></footer>`;
 }
 
 export function readingContents(items) {

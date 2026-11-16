@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOPICS = json.loads((ROOT / "content/data/daily-paper-topics.json").read_text())
 ARCHIVE = ROOT / "content/daily-papers"
 FEED = "https://rss.arxiv.org/rss/" + "+".join(TOPICS["categories"])
-USER_AGENT = "BORAN002-Paper-Digest/1.0 (+https://boran002.github.io/papers/daily/)"
+USER_AGENT = "RivenZhang01-Paper-Digest/1.0 (+https://rivenzhang01.github.io/papers/daily/)"
 NS = "{http://arxiv.org/schemas/atom}"
 LIMIT = 5
 

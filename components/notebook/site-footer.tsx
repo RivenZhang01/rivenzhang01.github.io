@@ -28,7 +28,7 @@ export function SiteFooter() {
           </span>
           <span data-motion-label="">静态</span>
         </button>
-        <a href="https://github.com/BORAN002/boran002.github.io">GitHub ↗</a>
+        <a href="https://github.com/RivenZhang01/rivenzhang01.github.io">GitHub ↗</a>
       </div>
     </footer>
   );

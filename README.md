@@ -1,6 +1,6 @@
 # Note / Blog / Paper / About
 
-[网站](https://boran002.github.io/) · [Note](https://boran002.github.io/notes/) · [Blog](https://boran002.github.io/blog/) · [Paper](https://boran002.github.io/papers/) · [About](https://boran002.github.io/about/)
+[网站](https://rivenzhang01.github.io/) · [Note](https://rivenzhang01.github.io/notes/) · [Blog](https://rivenzhang01.github.io/blog/) · [Paper](https://rivenzhang01.github.io/papers/) · [About](https://rivenzhang01.github.io/about/)
 
 学习笔记、实践文章与论文阅读统一在本仓库维护。显示名称采用单数，已发布的 `/notes/`、`/papers/` 地址保持不变。
 
@@ -8,9 +8,9 @@
 
 | 栏目 | 内容 | 当前归类 |
 | --- | --- | --- |
-| Note | 持续维护的概念、主题与方法笔记，先解释 Basic，再提炼 Insight 与 Method | [Agent / Context Engineering](https://boran002.github.io/notes/agent-loop/) |
+| Note | 持续维护的概念、主题与方法笔记，先解释 Basic，再提炼 Insight 与 Method | [Agent / Context Engineering](https://rivenzhang01.github.io/notes/agent-loop/) |
 | Blog | 围绕具体问题展开的完整文章：项目复盘、实验记录、观点分析 | 暂无已发布文章 |
-| Paper | 单篇论文阅读、文献专题与综述，保留原文及证据来源 | [Agent Tool Use 2026](https://boran002.github.io/papers/agent-tool-use-2026/)，含 359 篇阅读笔记与 [Explorer](https://boran002.github.io/papers/agent-tool-use-2026/explorer/) |
+| Paper | 单篇论文阅读、文献专题与综述，保留原文及证据来源 | [Agent Tool Use 2026](https://rivenzhang01.github.io/papers/agent-tool-use-2026/)，含 359 篇阅读笔记与 [Explorer](https://rivenzhang01.github.io/papers/agent-tool-use-2026/explorer/) |
 | About | 本站内容范围、阅读方式与反馈入口 | `content/about.md` |
 
 一篇内容只维护一份正文。讨论可复用机制的文章放 Note，围绕一次实践得出结论的文章放 Blog，围绕原论文展开的阅读放 Paper；跨栏目关联使用链接。
@@ -50,7 +50,7 @@ npm run check
 
 `content/data/agent-tool-use-2026.json` 是 Agent Tool Use 专题的唯一数据源。`method` 保存有顺序的方法步骤；`evidence` 保存官方 PDF、实际核读页码、章节与阅读范围。保留稳定 ID，增删论文时同步计数。不要将仅依据摘要的概括标为正文阅读，更不能将阅读写成实验复现。
 
-`npm run content` 自动生成目录、359 篇独立阅读页、Explorer、[JSON 下载](https://boran002.github.io/data/agent-tool-use-2026.json) 和 [Markdown 下载](https://boran002.github.io/papers/agent-tool-use-2026/notes.md)。生成器为 `scripts/build-paper-catalog.mjs`，Explorer 模板为 `content/templates/paper-explorer.html`。
+`npm run content` 自动生成目录、359 篇独立阅读页、Explorer、[JSON 下载](https://rivenzhang01.github.io/data/agent-tool-use-2026.json) 和 [Markdown 下载](https://rivenzhang01.github.io/papers/agent-tool-use-2026/notes.md)。生成器为 `scripts/build-paper-catalog.mjs`，Explorer 模板为 `content/templates/paper-explorer.html`。
 
 发布构建会阻止缺少 Method 或正文依据的条目。本地查看编辑中的版本可用 `PAPER_NOTES_PREVIEW=1 npm run build:pages`；预览模式不能用于发布。
 

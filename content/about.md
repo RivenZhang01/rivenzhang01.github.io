@@ -20,4 +20,4 @@ description: '关于本站的内容、分类与阅读方式。'
 
 ## 反馈
 
-如有错误、失效链接或值得补充的资料，可以在 [GitHub Issues](https://github.com/BORAN002/boran002.github.io/issues) 留下对应页面和来源。
+如有错误、失效链接或值得补充的资料，可以在 [GitHub Issues](https://github.com/RivenZhang01/rivenzhang01.github.io/issues) 留下对应页面和来源。

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://boran002.github.io/sitemap.xml
+Sitemap: https://rivenzhang01.github.io/sitemap.xml

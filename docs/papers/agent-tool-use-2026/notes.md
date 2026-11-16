@@ -4,7 +4,7 @@
 
 每篇独立阅读页按 **Idea → Research Problem → Insight → Method** 展开，中文解释保留英文专业术语。Method 写明关键模块、数据与训练流程、执行方式；Sources 提供官方 PDF 与核读页码。
 
-[打开交互式文献检索](https://boran002.github.io/papers/agent-tool-use-2026/explorer/) · [下载全部笔记（Markdown）](https://boran002.github.io/papers/agent-tool-use-2026/notes.md) · [结构化数据（JSON）](https://boran002.github.io/data/agent-tool-use-2026.json)
+[打开交互式文献检索](https://rivenzhang01.github.io/papers/agent-tool-use-2026/explorer/) · [下载全部笔记（Markdown）](https://rivenzhang01.github.io/papers/agent-tool-use-2026/notes.md) · [结构化数据（JSON）](https://rivenzhang01.github.io/data/agent-tool-use-2026.json)
 
 仅收录 CVPR Main 与 ACL Long / Short，排除 Findings、Workshop、Industry 和 Demo。172 篇标为直接工具使用，187 篇为相关的执行、规划、记忆、安全和评测研究；九个方向用于阅读导航，边界存在交叉。
 
@@ -18,7 +18,7 @@
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_EpiAgent_An_Agent-Centric_System_for_Ancient_Inscription_Restoration_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c39/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_EpiAgent_An_Agent-Centric_System_for_Ancient_Inscription_Restoration_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c39/)
 
 #### Idea
 
@@ -54,7 +54,7 @@ EpiAgent 将古代碑文修复组织为 Observe–Conceive–Execute–Reevaluat
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Intuition_to_Investigation_A_Tool-Augmented_Reasoning_MLLM_Framework_for_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c44/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Intuition_to_Investigation_A_Tool-Augmented_Reasoning_MLLM_Framework_for_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c44/)
 
 #### Idea
 
@@ -90,7 +90,7 @@ TAR-FAS 将 Face Anti-Spoofing 从直观的二分类或简短描述，改成 Cha
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IPR-1_Interactive_Physical_Reasoner_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c61/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IPR-1_Interactive_Physical_Reasoner_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c61/)
 
 #### Idea
 
@@ -126,7 +126,7 @@ VLM/VLA 能表达行动意图，却通常缺少执行前 look-ahead；world mode
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Scaling_Agentic_Reinforcement_Learning_for_Tool-Integrated_Reasoning_in_VLMs_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c115/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Scaling_Agentic_Reinforcement_Learning_for_Tool-Integrated_Reasoning_in_VLMs_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c115/)
 
 #### Idea
 
@@ -162,7 +162,7 @@ VISTA-Gym 将多种视觉推理任务、26 个工具、可执行交互及可验�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/He_Training_One_Model_to_Master_Cross-Level_Agentic_Actions_via_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c140/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/He_Training_One_Model_to_Master_Cross-Level_Agentic_Actions_via_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c140/)
 
 #### Idea
 
@@ -198,7 +198,7 @@ CrossHA 将 action-space selection 与具体动作内容放进同一 policy，�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_DRAMA_Next-Gen_Dynamic_Orchestration_for_Resilient_Multi-Agent_Ecosystems_in_Flux_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c26/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_DRAMA_Next-Gen_Dynamic_Orchestration_for_Resilient_Multi-Agent_Ecosystems_in_Flux_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c26/)
 
 #### Idea
 
@@ -234,7 +234,7 @@ DRAMA 为成员随时加入、退出或恢复的 embodied multi-agent systems �
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c46/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c46/)
 
 #### Idea
 
@@ -270,7 +270,7 @@ GTR-Turbo 将 agent 在持续 RL 训练中保存的历史 checkpoints 合并为 
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_VS-Bench_Evaluating_VLMs_for_Strategic_Abilities_in_Multi-Agent_Environments_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c145/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_VS-Bench_Evaluating_VLMs_for_Strategic_Abilities_in_Multi-Agent_Environments_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c145/)
 
 #### Idea
 
@@ -306,7 +306,7 @@ VS-Bench 用十种具有图像与文字观察的 multi-agent games 分别测试 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1515/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e185/)
+[官方论文](https://aclanthology.org/2026.acl-long.1515/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e185/)
 
 #### Idea
 
@@ -342,7 +342,7 @@ MANTIS 将高交互 terminal simulation 拆成命令路由、状态维护与输�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1161/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a50/)
+[官方论文](https://aclanthology.org/2026.acl-long.1161/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a50/)
 
 #### Idea
 
@@ -380,7 +380,7 @@ AgentGL 把 Text-Attributed Graph 上的 node classification 与 link prediction
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1707/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a67/)
+[官方论文](https://aclanthology.org/2026.acl-long.1707/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a67/)
 
 #### Idea
 
@@ -416,7 +416,7 @@ ARCHITECT 在动态工具生成、验证、修复和复用中引入 Causal Tool 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1106/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e130/)
+[官方论文](https://aclanthology.org/2026.acl-long.1106/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e130/)
 
 #### Idea
 
@@ -452,7 +452,7 @@ AT²PO 将 agentic RL 的采样、credit assignment 与优化粒度统一到 int
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1001/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d95/)
+[官方论文](https://aclanthology.org/2026.acl-long.1001/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d95/)
 
 #### Idea
 
@@ -490,7 +490,7 @@ AutoReproduce 通过 paper lineage 补全论文没有写明的领域实现惯例
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.339/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a15/)
+[官方论文](https://aclanthology.org/2026.acl-long.339/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a15/)
 
 #### Idea
 
@@ -526,7 +526,7 @@ prefill 主要受 compute 限制，decode 的长上下文增量开销受 memory 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1886/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a71/)
+[官方论文](https://aclanthology.org/2026.acl-long.1886/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a71/)
 
 #### Idea
 
@@ -562,7 +562,7 @@ CAR-bench 在车载助手模拟环境中评估多轮 tool-using agent 的持续�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.623/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a34/)
+[官方论文](https://aclanthology.org/2026.acl-long.623/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a34/)
 
 #### Idea
 
@@ -600,7 +600,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.649/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a35/)
+[官方论文](https://aclanthology.org/2026.acl-long.649/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a35/)
 
 #### Idea
 
@@ -636,7 +636,7 @@ DART 在 RL 训练期间对现有 long CoT 轨迹构建 rollout tree，在高不
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1473/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a58/)
+[官方论文](https://aclanthology.org/2026.acl-long.1473/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a58/)
 
 #### Idea
 
@@ -672,7 +672,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.948/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a43/)
+[官方论文](https://aclanthology.org/2026.acl-long.948/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a43/)
 
 #### Idea
 
@@ -708,7 +708,7 @@ SLM 即使看到可用 schema，仍会生成语义合理但实际不存在的名
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1962/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a73/)
+[官方论文](https://aclanthology.org/2026.acl-long.1962/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a73/)
 
 #### Idea
 
@@ -744,7 +744,7 @@ GTPO 将多轮 tool-integrated reasoning 的 RL 信号从整条 trajectory 下�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.333/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a12/)
+[官方论文](https://aclanthology.org/2026.acl-long.333/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a12/)
 
 #### Idea
 
@@ -780,7 +780,7 @@ ET-Agent 将 tool-integrated reasoning 的优化目标扩展到行为校准：�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1951/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a72/)
+[官方论文](https://aclanthology.org/2026.acl-long.1951/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a72/)
 
 #### Idea
 
@@ -818,7 +818,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1319/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a55/)
+[官方论文](https://aclanthology.org/2026.acl-long.1319/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a55/)
 
 #### Idea
 
@@ -854,7 +854,7 @@ GenesisFunc 是 function-calling 训练数据生成 pipeline，以筛选后的 b
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.504/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a24/)
+[官方论文](https://aclanthology.org/2026.acl-long.504/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a24/)
 
 #### Idea
 
@@ -890,7 +890,7 @@ ELPO 从失败轨迹中定位首个在当前采样预算下不可恢复的步骤
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.968/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a45/)
+[官方论文](https://aclanthology.org/2026.acl-long.968/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a45/)
 
 #### Idea
 
@@ -928,7 +928,7 @@ LoopTool 把 tool-call 数据生成与模型训练闭合成迭代循环：训练
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2039/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a78/)
+[官方论文](https://aclanthology.org/2026.acl-long.2039/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a78/)
 
 #### Idea
 
@@ -964,7 +964,7 @@ MLCL 将 multilingual tool calling 作为语言输入与固定执行接口之间
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.231/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a7/)
+[官方论文](https://aclanthology.org/2026.acl-long.231/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a7/)
 
 #### Idea
 
@@ -1000,7 +1000,7 @@ MCP 服务器分散在不同站点与仓库，配置和文档各异，人工收�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a0/)
+[官方论文](https://aclanthology.org/2026.acl-long.1/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a0/)
 
 #### Idea
 
@@ -1038,7 +1038,7 @@ OctoTools 用标准化 tool cards 连接 planner 与 executor：planner 负责�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1283/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e155/)
+[官方论文](https://aclanthology.org/2026.acl-long.1283/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e155/)
 
 #### Idea
 
@@ -1074,7 +1074,7 @@ TP、PP、DP、EP、micro batch size、recompute 和 overlap 等参数相互影�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1715/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a68/)
+[官方论文](https://aclanthology.org/2026.acl-long.1715/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a68/)
 
 #### Idea
 
@@ -1110,7 +1110,7 @@ R2IF 用复合奖励让 function calling 的解释真正支持最终决策：除
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1288/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a54/)
+[官方论文](https://aclanthology.org/2026.acl-long.1288/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a54/)
 
 #### Idea
 
@@ -1146,7 +1146,7 @@ pilot experiments 发现高质量调用常伴随后续生成 entropy 降低，�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1477/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a59/)
+[官方论文](https://aclanthology.org/2026.acl-long.1477/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a59/)
 
 #### Idea
 
@@ -1182,7 +1182,7 @@ ReviewGrounder 将审稿拆成 draft、针对性 grounding 和 rubric-guided syn
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1599/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a64/)
+[官方论文](https://aclanthology.org/2026.acl-long.1599/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a64/)
 
 #### Idea
 
@@ -1218,7 +1218,7 @@ RIMRULE 从工具代理的失败经验提炼短规则，使用 Minimum Descripti
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1880/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a70/)
+[官方论文](https://aclanthology.org/2026.acl-long.1880/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a70/)
 
 #### Idea
 
@@ -1256,7 +1256,7 @@ Fission-GRPO 把当前策略产生的 tool-call 错误转换成新的 recovery c
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2152/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a82/)
+[官方论文](https://aclanthology.org/2026.acl-long.2152/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a82/)
 
 #### Idea
 
@@ -1292,7 +1292,7 @@ TEA-Bench 把 emotional support conversation 的评价从共情表达扩展到 t
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1184/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e141/)
+[官方论文](https://aclanthology.org/2026.acl-long.1184/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e141/)
 
 #### Idea
 
@@ -1328,7 +1328,7 @@ Temp-R1 将 temporal KGQA 从固定多组件流程转为单个可训练代理，
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.520/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a25/)
+[官方论文](https://aclanthology.org/2026.acl-long.520/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a25/)
 
 #### Idea
 
@@ -1364,7 +1364,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.376/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a17/)
+[官方论文](https://aclanthology.org/2026.acl-long.376/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a17/)
 
 #### Idea
 
@@ -1400,7 +1400,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2077/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a79/)
+[官方论文](https://aclanthology.org/2026.acl-long.2077/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a79/)
 
 #### Idea
 
@@ -1436,7 +1436,7 @@ TInR-U 探索 Tool-Internalized Reasoning：把工具功能、schema 与使用�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.855/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a40/)
+[官方论文](https://aclanthology.org/2026.acl-long.855/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a40/)
 
 #### Idea
 
@@ -1474,7 +1474,7 @@ ToolPRM 将 structured function calling 拆成函数选择、参数名称和值�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2037/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a77/)
+[官方论文](https://aclanthology.org/2026.acl-long.2037/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a77/)
 
 #### Idea
 
@@ -1510,7 +1510,7 @@ Trajectory2Task 采用 trajectory-first 数据合成：先在可执行工具环�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.452/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a21/)
+[官方论文](https://aclanthology.org/2026.acl-long.452/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a21/)
 
 #### Idea
 
@@ -1546,7 +1546,7 @@ GEM 提出 Text-to-Trajectory 数据范式：从网页语料中已有的操作�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.684/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e81/)
+[官方论文](https://aclanthology.org/2026.acl-long.684/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e81/)
 
 #### Idea
 
@@ -1584,7 +1584,7 @@ ZARA 把运动传感器序列转为可解释统计证据，由 LLM agents 逐步
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.457/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e46/)
+[官方论文](https://aclanthology.org/2026.acl-long.457/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e46/)
 
 #### Idea
 
@@ -1622,7 +1622,7 @@ ACIArena 以统一接口评测 Agent Cascading Injection：将多种 MAS、不�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1711/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e203/)
+[官方论文](https://aclanthology.org/2026.acl-long.1711/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e203/)
 
 #### Idea
 
@@ -1658,7 +1658,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2058/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e236/)
+[官方论文](https://aclanthology.org/2026.acl-long.2058/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e236/)
 
 #### Idea
 
@@ -1696,7 +1696,7 @@ AgentGym2 以去除理想化条件的开放数字环境评测 LLM Agent：仅提
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.230/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e21/)
+[官方论文](https://aclanthology.org/2026.acl-long.230/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e21/)
 
 #### Idea
 
@@ -1734,7 +1734,7 @@ AgentOCR 将不断增长的 observation–action 历史渲染为图像，让 VLM
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1524/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e186/)
+[官方论文](https://aclanthology.org/2026.acl-long.1524/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e186/)
 
 #### Idea
 
@@ -1770,7 +1770,7 @@ Reinforced Agent Merging（RAM）按 RL task vectors 的重叠分布合并不同
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.182/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e18/)
+[官方论文](https://aclanthology.org/2026.acl-long.182/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e18/)
 
 #### Idea
 
@@ -1806,7 +1806,7 @@ ML agent 每次验证 hypothesis 都可能触发长时间模型训练，使 tree
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2151/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e245/)
+[官方论文](https://aclanthology.org/2026.acl-long.2151/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e245/)
 
 #### Idea
 
@@ -1842,7 +1842,7 @@ Parallelism 的价值来自互补信息而非副本数量本身：重复 action 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.318/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e30/)
+[官方论文](https://aclanthology.org/2026.acl-long.318/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e30/)
 
 #### Idea
 
@@ -1878,7 +1878,7 @@ STEP-HRL 用 high-level subtask policy、low-level action policy 与 local-progr
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1743/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e206/)
+[官方论文](https://aclanthology.org/2026.acl-long.1743/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e206/)
 
 #### Idea
 
@@ -1914,7 +1914,7 @@ TraitBasis 用 activation steering 控制 user simulator 的 impatience、skepti
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2192/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e247/)
+[官方论文](https://aclanthology.org/2026.acl-long.2192/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e247/)
 
 #### Idea
 
@@ -1950,7 +1950,7 @@ User simulator 是影响 evaluation 的组成部分，而非中性接口；相�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.112/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e15/)
+[官方论文](https://aclanthology.org/2026.acl-long.112/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e15/)
 
 #### Idea
 
@@ -1986,7 +1986,7 @@ Mixture-of-Minds 将 table reasoning 分为 Planning、Coding、Answering 三种
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.570/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a30/)
+[官方论文](https://aclanthology.org/2026.acl-long.570/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a30/)
 
 #### Idea
 
@@ -2022,7 +2022,7 @@ SynthAgent 同时合成 tool-use tasks、专属 virtual APIs、mock users 和 mo
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.345/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e32/)
+[官方论文](https://aclanthology.org/2026.acl-long.345/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e32/)
 
 #### Idea
 
@@ -2058,7 +2058,7 @@ Neologisms 的含义可能与字面形式完全不同，parametric knowledge 不
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1432/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e175/)
+[官方论文](https://aclanthology.org/2026.acl-long.1432/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e175/)
 
 #### Idea
 
@@ -2094,7 +2094,7 @@ Agent 的能力缺口不一定来自 base model 参数，也可能是 workflow �
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.69/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e11/)
+[官方论文](https://aclanthology.org/2026.acl-long.69/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e11/)
 
 #### Idea
 
@@ -2130,7 +2130,7 @@ Skill 的价值应通过后续任务中的成功使用检验。将相似任务�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1308/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e160/)
+[官方论文](https://aclanthology.org/2026.acl-long.1308/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e160/)
 
 #### Idea
 
@@ -2166,7 +2166,7 @@ Sparse terminal reward 很难指出哪一步忽略了目标或历史，raw entro
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1104/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e129/)
+[官方论文](https://aclanthology.org/2026.acl-long.1104/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e129/)
 
 #### Idea
 
@@ -2202,7 +2202,7 @@ Consistency 与 correctness 必须分开检验：在刻意模糊、没有确定 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.211/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a4/)
+[官方论文](https://aclanthology.org/2026.acl-long.211/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a4/)
 
 #### Idea
 
@@ -2238,7 +2238,7 @@ Timely Machine 用 wall-clock time 重新定义 agentic test-time scaling，让 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.86/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e14/)
+[官方论文](https://aclanthology.org/2026.acl-long.86/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e14/)
 
 #### Idea
 
@@ -2274,7 +2274,7 @@ SpreadsheetAgent 先用 incremental extraction–verification loop 理解 spread
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1987/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e228/)
+[官方论文](https://aclanthology.org/2026.acl-long.1987/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e228/)
 
 #### Idea
 
@@ -2310,7 +2310,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.478/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a23/)
+[官方论文](https://aclanthology.org/2026.acl-long.478/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a23/)
 
 #### Idea
 
@@ -2350,7 +2350,7 @@ Mandatory actions 与 autonomous preferences 应分开分析，语言风格和�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AeroAgent_A_Vision-Physics-Decision_Framework_for_Aerodynamic_Vehicle_Design_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c8/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AeroAgent_A_Vision-Physics-Decision_Framework_for_Aerodynamic_Vehicle_Design_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c8/)
 
 #### Idea
 
@@ -2386,7 +2386,7 @@ AeroAgent 将 text / image-to-3D、aerodynamic surrogate 与 design planner 接�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Agentic_Retoucher_for_Text-To-Image_Generation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c11/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Agentic_Retoucher_for_Text-To-Image_Generation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c11/)
 
 #### Idea
 
@@ -2422,7 +2422,7 @@ T2I 模型仍容易生成异常手指、面部、文字与交互关系。这些 
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_ARM-Thinker_Reinforcing_Multimodal_Generative_Reward_Models_with_Agentic_Tool_Use_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c5/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_ARM-Thinker_Reinforcing_Multimodal_Generative_Reward_Models_with_Agentic_Tool_Use_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c5/)
 
 #### Idea
 
@@ -2458,7 +2458,7 @@ Reward model 自身也会 hallucinate：候选答案仅在微小视觉细节、�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Beyond_Sequential_Tools_A_Unified_VLM_Agent_System_for_Photographic_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c17/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Beyond_Sequential_Tools_A_Unified_VLM_Agent_System_for_Photographic_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c17/)
 
 #### Idea
 
@@ -2494,7 +2494,7 @@ CVPR 2026 · Main · 直接工具使用
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c29/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c29/)
 
 #### Idea
 
@@ -2530,7 +2530,7 @@ Expert 的能力可以由语义描述与实际 benchmark behavior 共同表征�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c30/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c30/)
 
 #### Idea
 
@@ -2566,7 +2566,7 @@ Perception Programs（P²）把 depth、optical flow、correspondence 等 vision
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_EvoGraph-R1_Self-Evolving_Multimodal_Knowledge_Hypergraphs_for_Agentic_Retrieval_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c40/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_EvoGraph-R1_Self-Evolving_Multimodal_Knowledge_Hypergraphs_for_Agentic_Retrieval_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c40/)
 
 #### Idea
 
@@ -2602,7 +2602,7 @@ Knowledge retrieval 与 knowledge maintenance 可以放在同一个 interaction 
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_FusionAgent_A_Multimodal_Agent_with_Dynamic_Model_Selection_for_Human_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c45/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_FusionAgent_A_Multimodal_Agent_with_Dynamic_Model_Selection_for_Human_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c45/)
 
 #### Idea
 
@@ -2638,7 +2638,7 @@ FusionAgent 将 face、gait、body recognition models 作为可选择的 tools�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Geometrically-Constrained_Agent_for_Spatial_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c51/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Geometrically-Constrained_Agent_for_Spatial_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c51/)
 
 #### Idea
 
@@ -2674,7 +2674,7 @@ VLM 擅长理解“面向水槽”等语义，却容易在精确 orientation、r
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_GeoMMBench_and_GeoMMAgent_Toward_Expert-Level_Multimodal_Intelligence_in_Geoscience_and_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c50/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_GeoMMBench_and_GeoMMAgent_Toward_Expert-Level_Multimodal_Intelligence_in_Geoscience_and_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c50/)
 
 #### Idea
 
@@ -2710,7 +2710,7 @@ CVPR 2026 · Main · 直接工具使用
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Graph-to-Frame_RAG_Visual-Space_Knowledge_Fusion_for_Training-Free_and_Auditable_Video_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c52/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Graph-to-Frame_RAG_Visual-Space_Knowledge_Fusion_for_Training-Free_and_Auditable_Video_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c52/)
 
 #### Idea
 
@@ -2746,7 +2746,7 @@ Video-RAG 常把字幕、描述、知识文本或多个片段加入 context，�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c59/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c59/)
 
 #### Idea
 
@@ -2782,7 +2782,7 @@ RestoreAgent、AgenticIR 等系统依靠逐步调用独立修复模型，噪声�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_IBISAgent_Reinforcing_Pixel-Level_Visual_Reasoning_in_MLLMs_for_Universal_Biomedical_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c60/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_IBISAgent_Reinforcing_Pixel-Level_Visual_Reasoning_in_MLLMs_for_Universal_Biomedical_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c60/)
 
 #### Idea
 
@@ -2818,7 +2818,7 @@ IBISAgent 将 biomedical segmentation 从一次性生成隐式 segmentation toke
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_JarvisEvo_Towards_a_Self-Evolving_Photo_Editing_Agent_with_Synergistic_Editor-Evaluator_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c64/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_JarvisEvo_Towards_a_Self-Evolving_Photo_Editing_Agent_with_Synergistic_Editor-Evaluator_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c64/)
 
 #### Idea
 
@@ -2854,7 +2854,7 @@ JarvisEvo 将修图、观察编辑结果、自评分和反思放入 interleaved 
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c69/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c69/)
 
 #### Idea
 
@@ -2890,7 +2890,7 @@ LFPC 用两阶段 RL 学习真正依赖 image crop 的高分辨率问答。第�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Learning_to_Select_Visual_Tools_from_Experience_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c70/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Learning_to_Select_Visual_Tools_from_Experience_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c70/)
 
 #### Idea
 
@@ -2926,7 +2926,7 @@ Training-free prompting 依赖工具描述和模型既有知识，SFT 依赖人�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LensWalk_Agentic_Video_Understanding_by_Planning_How_You_See_in_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c71/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LensWalk_Agentic_Video_Understanding_by_Planning_How_You_See_in_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c71/)
 
 #### Idea
 
@@ -2962,7 +2962,7 @@ LensWalk 把视频理解中的 observation 本身变为 Agent 决策。Reasoner 
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Lighting-grounded_Video_Generation_with_Renderer-based_Agent_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c72/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Lighting-grounded_Video_Generation_with_Renderer-based_Agent_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c72/)
 
 #### Idea
 
@@ -2998,7 +2998,7 @@ LiVER 让 renderer-based agents 把自然语言中的场景布局、灯光与相
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_LongVT_Incentivizing_Thinking_with_Long_Videos_via_Native_Tool_Calling_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c73/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_LongVT_Incentivizing_Thinking_with_Long_Videos_via_Native_Tool_Calling_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c73/)
 
 #### Idea
 
@@ -3034,7 +3034,7 @@ LongVT 让长视频模型在全局稀疏浏览后原生调用 crop_video(start_t
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_META_Meta_Evolution_of_Tool_Trajectory_Adaptation_for_Long-Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c74/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_META_Meta_Evolution_of_Tool_Trajectory_Adaptation_for_Long-Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c74/)
 
 #### Idea
 
@@ -3070,7 +3070,7 @@ META 在 frozen Orchestrator 和 Workers 之外维护会演化的 Meta Toolset�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OctoT2I_A_Self-Evolving_Agentic_Text-to-Image_Router_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c86/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OctoT2I_A_Self-Evolving_Agentic_Text-to-Image_Router_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c86/)
 
 #### Idea
 
@@ -3106,7 +3106,7 @@ OctoT2I 把多个 text-to-image models 的选择定义为满足质量阈值下�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_OralGPT-Plus_Learning_to_Use_Visual_Tools_via_Reinforcement_Learning_for_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c87/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_OralGPT-Plus_Learning_to_Use_Visual_Tools_via_Reinforcement_Learning_for_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c87/)
 
 #### Idea
 
@@ -3142,7 +3142,7 @@ OralGPT-Plus 将 panoramic X-ray 理解组织成观察、局部复查与左右�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Fayyazi_Proof-of-Perception_Certified_Tool-Using_Multimodal_Reasoning_with_Compositional_Conformal_Guarantees_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c93/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Fayyazi_Proof-of-Perception_Certified_Tool-Using_Multimodal_Reasoning_with_Compositional_Conformal_Guarantees_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c93/)
 
 #### Idea
 
@@ -3178,7 +3178,7 @@ Proof-of-Perception（PoP）把多模态推理编译为 perception/fusion DAG，
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_REALM_An_MLLM-Agent_Framework_for_Open_World_3D_Reasoning_Segmentation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c97/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_REALM_An_MLLM-Agent_Framework_for_Open_World_3D_Reasoning_Segmentation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c97/)
 
 #### Idea
 
@@ -3214,7 +3214,7 @@ CLIP 查询或基础 open-vocabulary segmentation 能匹配类别名称，却难
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Refer-Agent_A_Collaborative_Multi-Agent_System_with_Reasoning_and_Reflection_for_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c102/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Refer-Agent_A_Collaborative_Multi-Agent_System_with_Reasoning_and_Reflection_for_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c102/)
 
 #### Idea
 
@@ -3250,7 +3250,7 @@ Refer-Agent 用无需微调的多 agent pipeline 完成 Referring Video Object S
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RetouchIQ_MLLM_Agents_for_Instruction-Based_Image_Retouching_with_Generalist_Reward_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c106/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RetouchIQ_MLLM_Agents_for_Instruction-Based_Image_Retouching_with_Generalist_Reward_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c106/)
 
 #### Idea
 
@@ -3286,7 +3286,7 @@ RetouchIQ 训练 MLLM 将审美指令映射为可执行 Lightroom 参数，并�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_REVISOR_Beyond_Textual_Reflection_Towards_Multimodal_Introspective_Reasoning_in_Long-Form_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c98/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_REVISOR_Beyond_Textual_Reflection_Towards_Multimodal_Introspective_Reasoning_in_Long-Form_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c98/)
 
 #### Idea
 
@@ -3322,7 +3322,7 @@ REVISOR 把长视频 reflection 改成可重新获取视觉证据的两阶段推
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Park_See_and_Fix_the_Flaws_Enabling_VLMs_and_Diffusion_Models_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c120/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Park_See_and_Fix_the_Flaws_Enabling_VLMs_and_Diffusion_Models_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c120/)
 
 #### Idea
 
@@ -3358,7 +3358,7 @@ ArtiAgent 从真实图像主动合成 structural visual artifacts，同时产生
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Further_Think_Deeper_Advancing_VLMs_Reasoning_Ability_with_Low-level_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c117/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Further_Think_Deeper_Advancing_VLMs_Reasoning_Ability_with_Low-level_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c117/)
 
 #### Idea
 
@@ -3394,7 +3394,7 @@ ForeSight 让 VLM 在推理中主动调用 Canny、Zoom-In 和 Color tools，并
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Seeing_as_Experts_Do_A_Knowledge-Augmented_Agent_for_Open-Set_Fine-Grained_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c122/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Seeing_as_Experts_Do_A_Knowledge-Augmented_Agent_for_Open-Set_Fine-Grained_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c122/)
 
 #### Idea
 
@@ -3430,7 +3430,7 @@ KFRA 将 fine-grained recognition 扩展为 knowledge-augmented reasoning：先�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c124/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c124/)
 
 #### Idea
 
@@ -3466,7 +3466,7 @@ SenseSearch 在同一 agentic VLM 中协调 text search、reverse image search �
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SpaceTools_Tool-Augmented_Spatial_Reasoning_via_Double_Interactive_RL_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c127/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SpaceTools_Tool-Augmented_Spatial_Reasoning_via_Double_Interactive_RL_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c127/)
 
 #### Idea
 
@@ -3502,7 +3502,7 @@ VLM 的定性识别能力不等于 metrically precise spatial reasoning。固定
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking_with_Programming_Vision_Towards_a_Unified_View_for_Thinking_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c136/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking_with_Programming_Vision_Towards_a_Unified_View_for_Thinking_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c136/)
 
 #### Idea
 
@@ -3538,7 +3538,7 @@ CodeVision 以可执行 code 统一 visual tool use，允许模型组合图像�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Thinking_With_Videos_Multimodal_Tool-Augmented_Reinforcement_Learning_for_Long_Video_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c134/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Thinking_With_Videos_Multimodal_Tool-Augmented_Reinforcement_Learning_for_Long_Video_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c134/)
 
 #### Idea
 
@@ -3574,7 +3574,7 @@ VITAL（Video Intelligence via Tool-Augmented Learning）在视频推理链中�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_VideoARM_Agentic_Reasoning_over_Hierarchical_Memory_for_Long-Form_Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c150/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_VideoARM_Agentic_Reasoning_over_Hierarchical_Memory_for_Long-Form_Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c150/)
 
 #### Idea
 
@@ -3610,7 +3610,7 @@ VideoTree 等方法依赖固定推理流程，DVD 等先穷尽处理 clips 再�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_VideoChat-M1_Collaborative_Policy_Planning_for_Video_Understanding_via_Multi-Agent_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c152/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_VideoChat-M1_Collaborative_Policy_Planning_for_Video_Understanding_via_Multi-Agent_Reinforcement_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c152/)
 
 #### Idea
 
@@ -3646,7 +3646,7 @@ VideoChat-M1 通过 Collaborative Policy Planning（CPP）让多个 agents 各�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VideoSeek_Long-Horizon_Video_Agent_with_Tool-Guided_Seeking_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c153/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VideoSeek_Long-Horizon_Video_Agent_with_Tool-Guided_Seeking_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c153/)
 
 #### Idea
 
@@ -3682,7 +3682,7 @@ VideoSeek 将长视频理解变成 query-aware evidence seeking，由 thinking L
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chi_Vinedresser3D_Towards_Agentic_Text-guided_3D_Editing_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c155/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chi_Vinedresser3D_Towards_Agentic_Text-guided_3D_Editing_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c155/)
 
 #### Idea
 
@@ -3718,7 +3718,7 @@ Text-guided 3D editing 需要同时理解复杂指令、定位编辑区并保留
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ViRC_Enhancing_Visual_Interleaved_Mathematical_CoT_with_Reason_Chunking_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c149/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ViRC_Enhancing_Visual_Interleaved_Mathematical_CoT_with_Reason_Chunking_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c149/)
 
 #### Idea
 
@@ -3754,7 +3754,7 @@ ViRC 用 Reason Chunking 把视觉数学推理划为 Critical Reasoning Units（
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Long_VISTA_A_Test-Time_Self-Improving_Video_Generation_Agent_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c144/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Long_VISTA_A_Test-Time_Self-Improving_Video_Generation_Agent_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c144/)
 
 #### Idea
 
@@ -3790,7 +3790,7 @@ VISTA 对黑盒 text-to-video generator 进行 test-time prompt optimization：�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Visual_Document_Understanding_and_Reasoning_A_Multi-Agent_Collaboration_Framework_with_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c157/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Visual_Document_Understanding_and_Reasoning_A_Multi-Agent_Collaboration_Framework_with_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c157/)
 
 #### Idea
 
@@ -3826,7 +3826,7 @@ MACT 将 visual document QA 拆成 planning、execution、judgment 与 answer �
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_VULCAN_Tool-Augmented_Multi_Agents_for_Iterative_3D_Object_Arrangement_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c146/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_VULCAN_Tool-Augmented_Multi_Agents_for_Iterative_3D_Object_Arrangement_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c146/)
 
 #### Idea
 
@@ -3862,7 +3862,7 @@ VULCAN 用 Planner、Executor 和 Evaluators 反复执行 3D object arrangement�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yeo_WorldMM_Dynamic_Multimodal_Memory_Agent_for_Long_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c160/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yeo_WorldMM_Dynamic_Multimodal_Memory_Agent_for_Long_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c160/)
 
 #### Idea
 
@@ -3898,7 +3898,7 @@ WorldMM 为超长视频构建 episodic、semantic 和 visual 三类互补记忆�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ZoomEarth_Active_Perception_for_Ultra-High-Resolution_Geospatial_Vision-Language_Tasks_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c161/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ZoomEarth_Active_Perception_for_Ultra-High-Resolution_Geospatial_Vision-Language_Tasks_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c161/)
 
 #### Idea
 
@@ -3934,7 +3934,7 @@ Dynamic resolution 或 token pruning 仍主要被动处理输入，提升分辨�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_3DrawAgent_Teaching_LLM_to_Draw_in_3D_with_Early_Contrastive_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c1/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_3DrawAgent_Teaching_LLM_to_Draw_in_3D_with_Early_Contrastive_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c1/)
 
 #### Idea
 
@@ -3970,7 +3970,7 @@ CVPR 2026 · Main · 扩展相关
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_A_Multi-Agent_Perception-Action_Alliance_for_Efficient_Long_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c2/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_A_Multi-Agent_Perception-Action_Alliance_for_Efficient_Long_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c2/)
 
 #### Idea
 
@@ -4006,7 +4006,7 @@ A4VL 让多个 VLM 先独立寻找 query-specific perception clues，再据此�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_AREA3D_Active_Reconstruction_Agent_with_Unified_Feed-Forward_3D_Perception_and_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c4/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_AREA3D_Active_Reconstruction_Agent_with_Unified_Feed-Forward_3D_Perception_and_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c4/)
 
 #### Idea
 
@@ -4042,7 +4042,7 @@ Coverage、occupancy 和 overlap 等几何启发式不能直接识别哪些区�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EVA_Efficient_Reinforcement_Learning_for_End-to-End_Video_Agent_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c34/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EVA_Efficient_Reinforcement_Learning_for_End-to-End_Video_Agent_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c34/)
 
 #### Idea
 
@@ -4078,7 +4078,7 @@ EVA 学习 planning-before-perception 的视频 Agent：最初仅根据问题决
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Graph2Eval_Automatic_Multimodal_Task_Generation_for_Agents_via_Knowledge_Graphs_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c53/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Graph2Eval_Automatic_Multimodal_Task_Generation_for_Agents_via_Knowledge_Graphs_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c53/)
 
 #### Idea
 
@@ -4114,7 +4114,7 @@ Graph2Eval 将外部文档和真实网页转成 heterogeneous knowledge graph，
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Hierarchical_Long_Video_Understanding_with_Audiovisual_Entity_Cohesion_and_Agentic_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c57/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Hierarchical_Long_Video_Understanding_with_Audiovisual_Entity_Cohesion_and_Agentic_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c57/)
 
 #### Idea
 
@@ -4150,7 +4150,7 @@ HAVEN 将长视频离线组织为 global summary、scene、segment 与 canonical
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_ModularAgent_A_Task-Aware_Modular_Framework_for_Joint_Optimization_of_Multimodal_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c80/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_ModularAgent_A_Task-Aware_Modular_Framework_for_Joint_Optimization_of_Multimodal_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c80/)
 
 #### Idea
 
@@ -4186,7 +4186,7 @@ MLLM 擅长理解多模态目标，但缺乏可执行的环境动力学；world 
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Sohn_R4_Retrieval-Augmented_Reasoning_for_Vision-Language_Models_in_4D_Spatio-Temporal_Space_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c95/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Sohn_R4_Retrieval-Augmented_Reasoning_for_Vision-Language_Models_in_4D_Spatio-Temporal_Space_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c95/)
 
 #### Idea
 
@@ -4222,7 +4222,7 @@ R4 为 frozen VLM 增加持续更新的 object-centric 4D memory：每个对象�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Resolving_Evidence_Sparsity_Agentic_Context_Engineering_for_Long-Document_Understanding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c103/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Resolving_Evidence_Sparsity_Agentic_Context_Engineering_for_Long-Document_Understanding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c103/)
 
 #### Idea
 
@@ -4258,7 +4258,7 @@ SLEUTH 以 coarse-to-fine context engineering 解决长文档证据稀疏：先�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_SAGE_Training_Smart_Any-Horizon_Agents_for_Long_Video_Reasoning_with_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c109/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_SAGE_Training_Smart_Any-Horizon_Agents_for_Long_Video_Reasoning_with_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c109/)
 
 #### Idea
 
@@ -4294,7 +4294,7 @@ SAGE 学习 any-horizon video reasoning，在短而简单的问题上直接回�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c116/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c116/)
 
 #### Idea
 
@@ -4330,7 +4330,7 @@ SciEducator 用 Plan–Do–Study–Act 循环理解科学视频：规划候选�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Select_Less_Reason_More_Prioritizing_Evidence_Purity_for_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c123/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Select_Less_Reason_More_Prioritizing_Evidence_Purity_for_Video_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c123/)
 
 #### Idea
 
@@ -4366,7 +4366,7 @@ EARL 将 video reasoning 的 frame selection 与 localized re-sampling 联合训
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SVAgent_Storyline-guided_Long_Video_Understanding_via_Cross-Modal_Multi-Agent_Collaboration_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c111/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SVAgent_Storyline-guided_Long_Video_Understanding_via_Cross-Modal_Multi-Agent_Collaboration_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c111/)
 
 #### Idea
 
@@ -4402,7 +4402,7 @@ Storyline 提供跨帧时间结构，hypothesis 则明确需要寻找支持或�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Symphony_A_Cognitively-Inspired_Multi-Agent_System_for_Long-Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c128/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Symphony_A_Cognitively-Inspired_Multi-Agent_System_for_Long-Video_Understanding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c128/)
 
 #### Idea
 
@@ -4438,7 +4438,7 @@ Symphony 按能力而非单纯模态分工组织长视频 agent：Planning 负�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Think_Then_Verify_A_Hypothesis-Verification_Multi-Agent_Framework_for_Long_Video_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c133/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Think_Then_Verify_A_Hypothesis-Verification_Multi-Agent_Framework_for_Long_Video_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c133/)
 
 #### Idea
 
@@ -4474,7 +4474,7 @@ VideoHV-Agent 把 multiple-choice video QA 转为 hypothesis–verification。Th
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2161/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e246/)
+[官方论文](https://aclanthology.org/2026.acl-long.2161/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e246/)
 
 #### Idea
 
@@ -4510,7 +4510,7 @@ EGAgent 为跨天乃至一周的 egocentric video QA 建立带时间的 entity s
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.843/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a39/)
+[官方论文](https://aclanthology.org/2026.acl-long.843/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a39/)
 
 #### Idea
 
@@ -4546,7 +4546,7 @@ ChartAgent 把图表 QA 的中间推理放回图像空间：agent 反复定位 l
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1909/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d193/)
+[官方论文](https://aclanthology.org/2026.acl-long.1909/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d193/)
 
 #### Idea
 
@@ -4582,7 +4582,7 @@ Deep-Reporter 将 deep research 扩展到包含图表、示意图和文字证据
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2129/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d216/)
+[官方论文](https://aclanthology.org/2026.acl-long.2129/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d216/)
 
 #### Idea
 
@@ -4618,7 +4618,7 @@ Doc-V* 将 OCR-free 多页文档问答改为 coarse-to-fine 的交互式证据�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1234/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a52/)
+[官方论文](https://aclanthology.org/2026.acl-long.1234/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a52/)
 
 #### Idea
 
@@ -4654,7 +4654,7 @@ DocLens 把长视觉文档取证分成 page navigation 与 element localization 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.605/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e66/)
+[官方论文](https://aclanthology.org/2026.acl-long.605/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e66/)
 
 #### Idea
 
@@ -4690,7 +4690,7 @@ DORA 用 dual-objective RL 同时训练多模态 agent 的检索质量与回答�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1169/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e139/)
+[官方论文](https://aclanthology.org/2026.acl-long.1169/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e139/)
 
 #### Idea
 
@@ -4726,7 +4726,7 @@ Graph-S3 为 agentic textual graph retrieval 合成可逐步评价的监督，�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2076/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d210/)
+[官方论文](https://aclanthology.org/2026.acl-long.2076/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d210/)
 
 #### Idea
 
@@ -4764,7 +4764,7 @@ I2E 先把图片分解为可操作的 amodal object layers 与背景，再由 ph
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1876/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e220/)
+[官方论文](https://aclanthology.org/2026.acl-long.1876/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e220/)
 
 #### Idea
 
@@ -4800,7 +4800,7 @@ LongVideoAgent 让 master LLM 按问题反复选择定位片段、查看局部�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.225/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d25/)
+[官方论文](https://aclanthology.org/2026.acl-long.225/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d25/)
 
 #### Idea
 
@@ -4836,7 +4836,7 @@ ACL 2026 · Long · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.549/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a27/)
+[官方论文](https://aclanthology.org/2026.acl-long.549/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a27/)
 
 #### Idea
 
@@ -4874,7 +4874,7 @@ gold tool trace 不仅提供局部标签，还定义一组有限的有效动作�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.404/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a18/)
+[官方论文](https://aclanthology.org/2026.acl-long.404/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a18/)
 
 #### Idea
 
@@ -4910,7 +4910,7 @@ Shanks 让 spoken language model 在用户仍说话时处理固定时长 speech 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.223/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a6/)
+[官方论文](https://aclanthology.org/2026.acl-long.223/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a6/)
 
 #### Idea
 
@@ -4946,7 +4946,7 @@ Simple-VGC 按 visual grounding 的失败机制组合三种图像操作：reuse 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.677/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e78/)
+[官方论文](https://aclanthology.org/2026.acl-long.677/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e78/)
 
 #### Idea
 
@@ -4984,7 +4984,7 @@ SlideAgent 先离线式构建 query-agnostic 的 global、page、element 三层�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.679/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e80/)
+[官方论文](https://aclanthology.org/2026.acl-long.679/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e80/)
 
 #### Idea
 
@@ -5020,7 +5020,7 @@ ReAct 等通用 agent 可能把地理关系当成语言相似性，混淆实体�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.256/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a8/)
+[官方论文](https://aclanthology.org/2026.acl-long.256/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a8/)
 
 #### Idea
 
@@ -5056,7 +5056,7 @@ Spec-o3 将稀有天体候选复核建模为 astronomer-aligned spectral inspect
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1997/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e230/)
+[官方论文](https://aclanthology.org/2026.acl-long.1997/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e230/)
 
 #### Idea
 
@@ -5092,7 +5092,7 @@ internal、external 和 rewrite 对应不同可靠性情形，将选择标签与
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.459/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a22/)
+[官方论文](https://aclanthology.org/2026.acl-long.459/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a22/)
 
 #### Idea
 
@@ -5128,7 +5128,7 @@ VoxMind 在 end-to-end spoken dialogue model 中加入 Think-before-Speak，并�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.767/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e95/)
+[官方论文](https://aclanthology.org/2026.acl-long.767/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e95/)
 
 #### Idea
 
@@ -5166,7 +5166,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.609/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e68/)
+[官方论文](https://aclanthology.org/2026.acl-long.609/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e68/)
 
 #### Idea
 
@@ -5202,7 +5202,7 @@ MrDRE把Deep Research Agents的能力评估从首次生成报告扩展为多轮�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1624/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a66/)
+[官方论文](https://aclanthology.org/2026.acl-long.1624/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a66/)
 
 #### Idea
 
@@ -5238,7 +5238,7 @@ SOAR 把 tool-returned observation tokens 也纳入训练，为其分配由前�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1440/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e176/)
+[官方论文](https://aclanthology.org/2026.acl-long.1440/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e176/)
 
 #### Idea
 
@@ -5280,7 +5280,7 @@ SAVER 在 Agent 把推理结果用于动作或 memory 前，生成结构不同�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ReFAct_Empowering_Multimodal_Web_Agents_with_Visual_and_Context_Focusing_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c100/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ReFAct_Empowering_Multimodal_Web_Agents_with_Visual_and_Context_Focusing_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c100/)
 
 #### Idea
 
@@ -5316,7 +5316,7 @@ ReFAct 在 Reasoning–Acting loop 中增加 Focusing action，让 Multimodal We
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_WebGym_Scaling_Training_Environments_for_Long-Horizon_Visual_Web_Agents_with_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c158/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_WebGym_Scaling_Training_Environments_for_Long-Horizon_Visual_Web_Agents_with_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c158/)
 
 #### Idea
 
@@ -5352,7 +5352,7 @@ WebGym 将 realistic visual web agent 的训练扩展为一个完整环境：大
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DRS-GUI_Dynamic_Region_Search_for_Training-Free_GUI_Grounding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c27/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DRS-GUI_Dynamic_Region_Search_for_Training-Free_GUI_Grounding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c27/)
 
 #### Idea
 
@@ -5388,7 +5388,7 @@ DRS-GUI 在最终坐标预测前插入 training-free 的 dynamic region search�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c33/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c33/)
 
 #### Idea
 
@@ -5424,7 +5424,7 @@ DualMirage 将 contour illusion 与受约束 adversarial perturbation 叠加成 
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Ego2Web_A_Web_Agent_Benchmark_Grounded_in_Egocentric_Videos_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c36/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Ego2Web_A_Web_Agent_Benchmark_Grounded_in_Egocentric_Videos_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c36/)
 
 #### Idea
 
@@ -5460,7 +5460,7 @@ Ego2Web 把 egocentric video perception 与真实网站执行放进同一 benchm
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GUI-CEval_A_Hierarchical_and_Comprehensive_Chinese_Benchmark_for_Mobile_GUI_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c47/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GUI-CEval_A_Hierarchical_and_Comprehensive_Chinese_Benchmark_for_Mobile_GUI_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c47/)
 
 #### Idea
 
@@ -5496,7 +5496,7 @@ GUI-CEval 将中文移动 GUI agent 的能力评价分成 foundation 与 applica
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_HATS_Hardness-Aware_Trajectory_Synthesis_for_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c54/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_HATS_Hardness-Aware_Trajectory_Synthesis_for_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c54/)
 
 #### Idea
 
@@ -5532,7 +5532,7 @@ OS-Genesis 等先随机探索再 reverse-synthesize instruction 的方法容易�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c55/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c55/)
 
 #### Idea
 
@@ -5568,7 +5568,7 @@ Layer-wise token-drop experiments 表明，历史 action tokens 在早期与对�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c162/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c162/)
 
 #### Idea
 
@@ -5604,7 +5604,7 @@ iSHIFT 在约 2.5B 的 GUI agent 中结合 latent thinking 与 conditional visua
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_to_Adapt_Self-Improving_Web_Agent_via_Cognitive-Aware_Exploration_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c67/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_to_Adapt_Self-Improving_Web_Agent_via_Cognitive-Aware_Exploration_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c67/)
 
 #### Idea
 
@@ -5640,7 +5640,7 @@ SCALE 让同一 web agent 分别扮演 Selector、Predictor 和固定 Judger，�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MMBench-GUI_A_Unified_Hierarchical_Evaluation_Framework_for_Multi-Platform_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c75/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MMBench-GUI_A_Unified_Hierarchical_Evaluation_Framework_for_Multi-Platform_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c75/)
 
 #### Idea
 
@@ -5676,7 +5676,7 @@ MMBench-GUI 提供四级 GUI 能力评测，依次检查 Content Understanding�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Think_Act_Teaching_Multimodal_Agents_to_Effectively_Interact_with_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c121/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Think_Act_Teaching_Multimodal_Agents_to_Effectively_Interact_with_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c121/)
 
 #### Idea
 
@@ -5712,7 +5712,7 @@ Toggle 指令描述的是目标状态，点击只是可能的状态转换，二�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kumbhar_Towards_GUI_Agents_Vision-Language_Diffusion_Models_for_GUI_Grounding_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c138/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kumbhar_Towards_GUI_Agents_Vision-Language_Diffusion_Models_for_GUI_Grounding_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c138/)
 
 #### Idea
 
@@ -5748,7 +5748,7 @@ Bounding box 的第一对坐标决定 anchor，第二对决定 spatial extent。
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1021/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e119/)
+[官方论文](https://aclanthology.org/2026.acl-long.1021/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e119/)
 
 #### Idea
 
@@ -5784,7 +5784,7 @@ OS-Symphony 将通用 computer-using agent 组织为 Orchestrator、Reflection-M
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.904/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a42/)
+[官方论文](https://aclanthology.org/2026.acl-long.904/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a42/)
 
 #### Idea
 
@@ -5820,7 +5820,7 @@ UI-Copilot 让 GUI policy 专注动作执行，把历史事实检索和数值计
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.68/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e10/)
+[官方论文](https://aclanthology.org/2026.acl-long.68/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e10/)
 
 #### Idea
 
@@ -5856,7 +5856,7 @@ Amazon-Bench用网页真实可交互功能来驱动任务生成，扩大到地�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.774/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e96/)
+[官方论文](https://aclanthology.org/2026.acl-long.774/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e96/)
 
 #### Idea
 
@@ -5892,7 +5892,7 @@ Anchor 从少量验证过的桌面轨迹中寻找 branch points，在已经到�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.613/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e69/)
+[官方论文](https://aclanthology.org/2026.acl-long.613/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e69/)
 
 #### Idea
 
@@ -5930,7 +5930,7 @@ Android Coach 将在线 GUI RL 的训练单位从 Single State Single Action 扩
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2001/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e231/)
+[官方论文](https://aclanthology.org/2026.acl-long.2001/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e231/)
 
 #### Idea
 
@@ -5966,7 +5966,7 @@ C-World提供可按需创建computer-use环境的系统，将工具动作空间�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.630/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d64/)
+[官方论文](https://aclanthology.org/2026.acl-long.630/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d64/)
 
 #### Idea
 
@@ -6002,7 +6002,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2064/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e238/)
+[官方论文](https://aclanthology.org/2026.acl-long.2064/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e238/)
 
 #### Idea
 
@@ -6040,7 +6040,7 @@ DAC-Bench 将 mobile GUI 指令构造为带约束的有向任务图，覆盖 Seq
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1335/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e163/)
+[官方论文](https://aclanthology.org/2026.acl-long.1335/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e163/)
 
 #### Idea
 
@@ -6076,7 +6076,7 @@ VeriGUI让GUI agent在每步行动前显式检查上一动作是否产生预期�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.310/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e28/)
+[官方论文](https://aclanthology.org/2026.acl-long.310/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e28/)
 
 #### Idea
 
@@ -6112,7 +6112,7 @@ DUDE 在 web agent 与点击执行之间加入 task-aware evaluator，判断点�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1670/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e200/)
+[官方论文](https://aclanthology.org/2026.acl-long.1670/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e200/)
 
 #### Idea
 
@@ -6150,7 +6150,7 @@ PEEU 先让 Agent 自主探索网站，再从实际状态变化归纳 hindsight 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.428/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e41/)
+[官方论文](https://aclanthology.org/2026.acl-long.428/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e41/)
 
 #### Idea
 
@@ -6186,7 +6186,7 @@ single-turn RL训练时使用专家历史，部署时却面对自己的推理和
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1082/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e127/)
+[官方论文](https://aclanthology.org/2026.acl-long.1082/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e127/)
 
 #### Idea
 
@@ -6222,7 +6222,7 @@ BEPA 用两级 expert-to-policy assimilation 把强 GUI expert 的轨迹转成�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.856/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a41/)
+[官方论文](https://aclanthology.org/2026.acl-long.856/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a41/)
 
 #### Idea
 
@@ -6260,7 +6260,7 @@ GTA 把网站 crawling 与任务生成解耦：先缓存网页图，再检索并
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2052/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e235/)
+[官方论文](https://aclanthology.org/2026.acl-long.2052/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e235/)
 
 #### Idea
 
@@ -6296,7 +6296,7 @@ Super App的mini apps具有非标准控件、混合渲染和深层导航，通�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1313/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e161/)
+[官方论文](https://aclanthology.org/2026.acl-long.1313/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e161/)
 
 #### Idea
 
@@ -6332,7 +6332,7 @@ InfiniteWeb 自动生成可供 GUI agent 训练的多页面网站、任务与 ev
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1487/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e183/)
+[官方论文](https://aclanthology.org/2026.acl-long.1487/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e183/)
 
 #### Idea
 
@@ -6370,7 +6370,7 @@ InquireMobile 在 GUI 动作空间加入 call_user，通过 SFT 冷启动和规�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1202/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e144/)
+[官方论文](https://aclanthology.org/2026.acl-long.1202/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e144/)
 
 #### Idea
 
@@ -6406,7 +6406,7 @@ MaDS将双层memory与执行前multi-round debate结合：通用交互规范提�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1299/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e157/)
+[官方论文](https://aclanthology.org/2026.acl-long.1299/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e157/)
 
 #### Idea
 
@@ -6442,7 +6442,7 @@ MAGNET 用双层外部记忆适应 mobile GUI 的 appearance drift 与 workflow 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.316/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e29/)
+[官方论文](https://aclanthology.org/2026.acl-long.316/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e29/)
 
 #### Idea
 
@@ -6480,7 +6480,7 @@ MAS-Bench 以 139 个真实 Android 任务评测 GUI 与 API、deep link、RPA s
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.960/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e115/)
+[官方论文](https://aclanthology.org/2026.acl-long.960/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e115/)
 
 #### Idea
 
@@ -6516,7 +6516,7 @@ GUI中相似控件密集，模型常理解了语义却不能准确定位；Pass@
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1431/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e174/)
+[官方论文](https://aclanthology.org/2026.acl-long.1431/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e174/)
 
 #### Idea
 
@@ -6552,7 +6552,7 @@ MirrorCAPTCHA 将 CAPTCHA 处理作为 web agent 的独立交互能力评测，�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1422/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e173/)
+[官方论文](https://aclanthology.org/2026.acl-long.1422/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e173/)
 
 #### Idea
 
@@ -6590,7 +6590,7 @@ Mobile-R1 以三阶段 curriculum 将 VLM 从格式正确的单步执行推进�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.278/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a9/)
+[官方论文](https://aclanthology.org/2026.acl-long.278/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a9/)
 
 #### Idea
 
@@ -6626,7 +6626,7 @@ MobileWorld把mobile agent评测扩展到长程跨应用、主动询问用户和
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1375/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e168/)
+[官方论文](https://aclanthology.org/2026.acl-long.1375/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e168/)
 
 #### Idea
 
@@ -6662,7 +6662,7 @@ MPR-GUI 一方面建立严格跨语言对齐的 GUI perception/reasoning benchma
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2207/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e249/)
+[官方论文](https://aclanthology.org/2026.acl-long.2207/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e249/)
 
 #### Idea
 
@@ -6700,7 +6700,7 @@ NaturalGAIA 将可验证的知识关系路径与自然语言叙述分开，构�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1788/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e213/)
+[官方论文](https://aclanthology.org/2026.acl-long.1788/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e213/)
 
 #### Idea
 
@@ -6736,7 +6736,7 @@ GUI与embodied agents通常分别训练：前者输出精确像素位置，后�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1049/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a47/)
+[官方论文](https://aclanthology.org/2026.acl-long.1049/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a47/)
 
 #### Idea
 
@@ -6772,7 +6772,7 @@ NestBrowse 用嵌套控制结构把信息检索 agent 的全局推理与页面�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1669/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e199/)
+[官方论文](https://aclanthology.org/2026.acl-long.1669/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e199/)
 
 #### Idea
 
@@ -6810,7 +6810,7 @@ PersonalAlign 将个性化 GUI 分为两层 implicit intent：从含糊指令补
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.716/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e86/)
+[官方论文](https://aclanthology.org/2026.acl-long.716/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e86/)
 
 #### Idea
 
@@ -6846,7 +6846,7 @@ SynthAgent围绕新网站自动生成任务和执行轨迹，并将任务修订�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.988/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a46/)
+[官方论文](https://aclanthology.org/2026.acl-long.988/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a46/)
 
 #### Idea
 
@@ -6882,7 +6882,7 @@ WebClipper 把 web research 轨迹转换为 action–information dependency grap
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.21/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e4/)
+[官方论文](https://aclanthology.org/2026.acl-long.21/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e4/)
 
 #### Idea
 
@@ -6920,7 +6920,7 @@ SFT 本质上逐步预测下一 thought/action，数据过滤也应匹配这个�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1157/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e137/)
+[官方论文](https://aclanthology.org/2026.acl-long.1157/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e137/)
 
 #### Idea
 
@@ -6956,7 +6956,7 @@ WebSynthesis训练预测accessibility tree变化的LLM World Model，再在其�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1483/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e182/)
+[官方论文](https://aclanthology.org/2026.acl-long.1483/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e182/)
 
 #### Idea
 
@@ -6996,7 +6996,7 @@ ACL 2026 · Long · 扩展相关
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Song_CodeDance_A_Dynamic_Tool-integrated_MLLM_for_Executable_Visual_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c21/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Song_CodeDance_A_Dynamic_Tool-integrated_MLLM_for_Executable_Visual_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c21/)
 
 #### Idea
 
@@ -7032,7 +7032,7 @@ CodeDance 让 MLLM 用可执行 Python 组织 visual reasoning，把 image crop�
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_CodeV_Code_with_Images_for_Faithful_Visual_Reasoning_via_Tool-Aware_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c22/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_CodeV_Code_with_Images_for_Faithful_Visual_Reasoning_via_Tool-Aware_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c22/)
 
 #### Idea
 
@@ -7068,7 +7068,7 @@ CodeV 将 visual tool use 表示为 Python code，并用 Tool-Aware Policy Optim
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Cross-Domain_Demo-to-Code_via_Neurosymbolic_Counterfactual_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c25/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Cross-Domain_Demo-to-Code_via_Neurosymbolic_Counterfactual_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c25/)
 
 #### Idea
 
@@ -7104,7 +7104,7 @@ NeSyCR 将 video-to-robot-code 看作 cross-domain procedure adaptation：先从
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_MoReGen_Multi-Agent_Motion-Reasoning_Engine_for_Code-based_Text-to-Video_Synthesis_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c79/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_MoReGen_Multi-Agent_Motion-Reasoning_Engine_for_Code-based_Text-to-Video_Synthesis_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c79/)
 
 #### Idea
 
@@ -7140,7 +7140,7 @@ MoReGen 用 multi-agent code generation 将 text-to-video 转换为显式的 phy
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_NERFIFY_A_Multi-Agent_Framework_for_Turning_NeRF_Papers_into_Code_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c83/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_NERFIFY_A_Multi-Agent_Framework_for_Turning_NeRF_Papers_into_Code_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c83/)
 
 #### Idea
 
@@ -7176,7 +7176,7 @@ NeRF 的 rendering equations、sampling、encoding、loss 和 training configura
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GardenDesigner_Encoding_Aesthetic_Principles_into_Jiangnan_Garden_Construction_via_a_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c48/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GardenDesigner_Encoding_Aesthetic_Principles_into_Jiangnan_Garden_Construction_via_a_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c48/)
 
 #### Idea
 
@@ -7212,7 +7212,7 @@ GardenDesigner 把江南园林的审美与文化规则编码到四个顺序协�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ai_ProSoftArena_Benchmarking_Hierarchical_Capabilities_of_Multi-modal_Agents_in_Professional_Software_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c90/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ai_ProSoftArena_Benchmarking_Hierarchical_Capabilities_of_Multi-modal_Agents_in_Professional_Software_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c90/)
 
 #### Idea
 
@@ -7248,7 +7248,7 @@ ProSoftArena 建立专业软件操作的分层能力体系，并在可复位 Win
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.962/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d92/)
+[官方论文](https://aclanthology.org/2026.acl-long.962/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d92/)
 
 #### Idea
 
@@ -7284,7 +7284,7 @@ HLS 工具的错误日志和 QoR 报告是比语言自评更具体的监督来�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.438/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d46/)
+[官方论文](https://aclanthology.org/2026.acl-long.438/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d46/)
 
 #### Idea
 
@@ -7320,7 +7320,7 @@ CodeEvo 通过 Coder 与 Reviewer 的交互生成代码训练数据：以 Schema
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.607/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e67/)
+[官方论文](https://aclanthology.org/2026.acl-long.607/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e67/)
 
 #### Idea
 
@@ -7356,7 +7356,7 @@ Text-based agents 要么读整文件引入噪声，要么读行范围截断函�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.3/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e1/)
+[官方论文](https://aclanthology.org/2026.acl-long.3/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e1/)
 
 #### Idea
 
@@ -7392,7 +7392,7 @@ Discover and Prove（DAP）将自动定理证明拆成发现答案与形式化�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1359/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d133/)
+[官方论文](https://aclanthology.org/2026.acl-long.1359/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d133/)
 
 #### Idea
 
@@ -7428,7 +7428,7 @@ EGSS 将软件修复的 test-time scaling 拆为按步骤不确定性分配搜�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1057/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e124/)
+[官方论文](https://aclanthology.org/2026.acl-long.1057/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e124/)
 
 #### Idea
 
@@ -7466,7 +7466,7 @@ FormalScience 将科学推导的 autoformalisation 组织为专家可介入的 a
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1403/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d137/)
+[官方论文](https://aclanthology.org/2026.acl-long.1403/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d137/)
 
 #### Idea
 
@@ -7502,7 +7502,7 @@ MavenCoder 根据当前模型对题目的推理 confidence 选择 direct plan、
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.732/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e89/)
+[官方论文](https://aclanthology.org/2026.acl-long.732/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e89/)
 
 #### Idea
 
@@ -7538,7 +7538,7 @@ ParaCodex 把 OpenMP GPU 并行化和 CUDA→OpenMP 迁移组织成有明确中�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1167/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e138/)
+[官方论文](https://aclanthology.org/2026.acl-long.1167/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e138/)
 
 #### Idea
 
@@ -7576,7 +7576,7 @@ ReLook 把网页代码的视觉反馈引入 agentic RL：策略生成代码、�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.786/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e98/)
+[官方论文](https://aclanthology.org/2026.acl-long.786/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e98/)
 
 #### Idea
 
@@ -7612,7 +7612,7 @@ Repository-level completion 需要项目 API、依赖和调用惯例，BM25、de
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1836/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e218/)
+[官方论文](https://aclanthology.org/2026.acl-long.1836/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e218/)
 
 #### Idea
 
@@ -7648,7 +7648,7 @@ LLM 能轻易生成 Solidity，但传统编译、静态扫描和测试很难证�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1154/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d115/)
+[官方论文](https://aclanthology.org/2026.acl-long.1154/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d115/)
 
 #### Idea
 
@@ -7686,7 +7686,7 @@ ChipSeek 将 Icarus Verilog、Yosys 和 OpenROAD 的反馈直接接入 RTL 生�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.201/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d19/)
+[官方论文](https://aclanthology.org/2026.acl-long.201/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d19/)
 
 #### Idea
 
@@ -7722,7 +7722,7 @@ CodeFlowBench将复杂程序拆成有依赖关系、逐轮实现的函数任务�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.399/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e38/)
+[官方论文](https://aclanthology.org/2026.acl-long.399/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e38/)
 
 #### Idea
 
@@ -7758,7 +7758,7 @@ unit-test assertions 是开发者选定的语义检查点，适合作为可验�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2170/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d218/)
+[官方论文](https://aclanthology.org/2026.acl-long.2170/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d218/)
 
 #### Idea
 
@@ -7796,7 +7796,7 @@ GitChameleon 2.0 把 library version 当作代码生成必须满足的显式条�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1311/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d129/)
+[官方论文](https://aclanthology.org/2026.acl-long.1311/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d129/)
 
 #### Idea
 
@@ -7832,7 +7832,7 @@ KoCo-Bench把domain-specific coding评测改为显式提供知识语料后，测
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1538/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e188/)
+[官方论文](https://aclanthology.org/2026.acl-long.1538/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e188/)
 
 #### Idea
 
@@ -7868,7 +7868,7 @@ MARS2 将多个独立优化的 code-generation agents 放入同一 tree-search �
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1566/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d158/)
+[官方论文](https://aclanthology.org/2026.acl-long.1566/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d158/)
 
 #### Idea
 
@@ -7906,7 +7906,7 @@ MMSciCode 从真实论文和其代码库中挖掘核心科学算法函数，要�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.269/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e23/)
+[官方论文](https://aclanthology.org/2026.acl-long.269/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e23/)
 
 #### Idea
 
@@ -7942,7 +7942,7 @@ OctoBench评测repository coding agents在真实scaffold中能否持续遵守多
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.415/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d43/)
+[官方论文](https://aclanthology.org/2026.acl-long.415/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d43/)
 
 #### Idea
 
@@ -7978,7 +7978,7 @@ RepoGenesis 把代码生成评测提升到从 README 构建完整 web microservi
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.745/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e92/)
+[官方论文](https://aclanthology.org/2026.acl-long.745/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e92/)
 
 #### Idea
 
@@ -8016,7 +8016,7 @@ RExBench 评测 coding agent 对已有 AI 研究提出的明确 extension 能否
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.862/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e107/)
+[官方论文](https://aclanthology.org/2026.acl-long.862/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e107/)
 
 #### Idea
 
@@ -8052,7 +8052,7 @@ SWE-bench等常见环境以规模较小的Python项目为主，不能代表kerne
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.707/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e84/)
+[官方论文](https://aclanthology.org/2026.acl-long.707/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e84/)
 
 #### Idea
 
@@ -8092,7 +8092,7 @@ ACL 2026 · Long · 扩展相关
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Paper2Figure_A_Multi-Agent_Collaborative_System_for_Figure_Generation_Towards_Academic_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c88/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Paper2Figure_A_Multi-Agent_Collaborative_System_for_Figure_Generation_Towards_Academic_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c88/)
 
 #### Idea
 
@@ -8128,7 +8128,7 @@ FigScript 把 nodes、edges、containers 和 styles 提升为语义可操作对�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c96/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c96/)
 
 #### Idea
 
@@ -8164,7 +8164,7 @@ RAAS 将 Agentic Supernet 的架构搜索重点转向评估信号质量：同一
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.714/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a36/)
+[官方论文](https://aclanthology.org/2026.acl-long.714/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a36/)
 
 #### Idea
 
@@ -8200,7 +8200,7 @@ breadth 和 depth 是同一查询过程中可反复切换的操作，而不是�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.448/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a20/)
+[官方论文](https://aclanthology.org/2026.acl-long.448/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a20/)
 
 #### Idea
 
@@ -8236,7 +8236,7 @@ DREAM 让 Deep Research 的评估也具备检索和工具能力，先独立于�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.971/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d93/)
+[官方论文](https://aclanthology.org/2026.acl-long.971/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d93/)
 
 #### Idea
 
@@ -8274,7 +8274,7 @@ FlowSearch 以可持续修改的 Dynamic Structured Knowledge Flow 组织 deep r
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.29/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e6/)
+[官方论文](https://aclanthology.org/2026.acl-long.29/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e6/)
 
 #### Idea
 
@@ -8310,7 +8310,7 @@ IntrAgent 面向 IntraView：只根据给定 scientific paper 回答细粒度研
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.41/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e8/)
+[官方论文](https://aclanthology.org/2026.acl-long.41/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e8/)
 
 #### Idea
 
@@ -8346,7 +8346,7 @@ think-search loop 会积累冗余文档和思考记录，长上下文中的重�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.114/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d12/)
+[官方论文](https://aclanthology.org/2026.acl-long.114/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d12/)
 
 #### Idea
 
@@ -8384,7 +8384,7 @@ MMSearch-R1 直接用 GRPO 训练 LMM 在真实互联网的 image search、text 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1952/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e226/)
+[官方论文](https://aclanthology.org/2026.acl-long.1952/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e226/)
 
 #### Idea
 
@@ -8420,7 +8420,7 @@ Paper Circle 将文献发现和单篇深读整合为共享状态的多 agent 平
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1224/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a51/)
+[官方论文](https://aclanthology.org/2026.acl-long.1224/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a51/)
 
 #### Idea
 
@@ -8456,7 +8456,7 @@ SGVEF-LOOP 把 MCP benchmark 构造视为探索隐含工具转移图的闭环过
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1793/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e214/)
+[官方论文](https://aclanthology.org/2026.acl-long.1793/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e214/)
 
 #### Idea
 
@@ -8494,7 +8494,7 @@ SPARKLE 用独立轻量 proxy model 控制 frozen reasoner 的 adaptive retrieva
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1736/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a69/)
+[官方论文](https://aclanthology.org/2026.acl-long.1736/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a69/)
 
 #### Idea
 
@@ -8530,7 +8530,7 @@ agent 可通过 query reformulation 和候选选择主动消解工具语义差�
 
 ACL 2026 · Short · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-short.70/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d228/)
+[官方论文](https://aclanthology.org/2026.acl-short.70/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d228/)
 
 #### Idea
 
@@ -8566,7 +8566,7 @@ xKG 将论文中的技术概念、层级依赖与可执行代码模块连接为 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.374/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e35/)
+[官方论文](https://aclanthology.org/2026.acl-long.374/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e35/)
 
 #### Idea
 
@@ -8602,7 +8602,7 @@ Search Agent、Agentic RAG 与 Deep Research 的工作快速增长，不同论�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.359/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e33/)
+[官方论文](https://aclanthology.org/2026.acl-long.359/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e33/)
 
 #### Idea
 
@@ -8638,7 +8638,7 @@ Final correctness 相同的两条轨迹，agent activation 与 dependency cohere
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1023/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e120/)
+[官方论文](https://aclanthology.org/2026.acl-long.1023/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e120/)
 
 #### Idea
 
@@ -8674,7 +8674,7 @@ BrowseComp-Plus 将 BrowseComp 的开放网页搜索改为固定、human-verifie
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1751/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e207/)
+[官方论文](https://aclanthology.org/2026.acl-long.1751/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e207/)
 
 #### Idea
 
@@ -8710,7 +8710,7 @@ Teacher 的角色可以由固定 policy anchor 改为失败时的指导者：对
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.950/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e112/)
+[官方论文](https://aclanthology.org/2026.acl-long.950/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e112/)
 
 #### Idea
 
@@ -8746,7 +8746,7 @@ Binary outcome reward 可能奖励跳过中间线索、猜对答案或编造解�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1170/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e140/)
+[官方论文](https://aclanthology.org/2026.acl-long.1170/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e140/)
 
 #### Idea
 
@@ -8782,7 +8782,7 @@ Cognitive Scaffold 将 long-horizon DeepResearch 的状态分为 Fluid Working C
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.216/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e20/)
+[官方论文](https://aclanthology.org/2026.acl-long.216/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e20/)
 
 #### Idea
 
@@ -8818,7 +8818,7 @@ Global plan 提供跨步目标锚点，Purifier 则隔离 noisy observations；�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1586/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e194/)
+[官方论文](https://aclanthology.org/2026.acl-long.1586/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e194/)
 
 #### Idea
 
@@ -8854,7 +8854,7 @@ DeepFact 把 Deep Research report 的 claim factuality verification 与 benchmar
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1249/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e148/)
+[官方论文](https://aclanthology.org/2026.acl-long.1249/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e148/)
 
 #### Idea
 
@@ -8890,7 +8890,7 @@ DR-Arena 让 Examiner 从新网页构建 Information Tree，并同时生成 deep
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1399/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e170/)
+[官方论文](https://aclanthology.org/2026.acl-long.1399/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e170/)
 
 #### Idea
 
@@ -8926,7 +8926,7 @@ Rewriter、Reranker、Answerer 的局部选择会影响下游全局结果；独�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1462/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e179/)
+[官方论文](https://aclanthology.org/2026.acl-long.1462/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e179/)
 
 #### Idea
 
@@ -8962,7 +8962,7 @@ CW-GRPO 保留 final-answer outcome advantage，用 LLM judge 对每轮 retrieva
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.288/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e25/)
+[官方论文](https://aclanthology.org/2026.acl-long.288/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e25/)
 
 #### Idea
 
@@ -8998,7 +8998,7 @@ Deep Research 同时消耗 evidence collection 与 long-form writing 的 context
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2196/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a83/)
+[官方论文](https://aclanthology.org/2026.acl-long.2196/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a83/)
 
 #### Idea
 
@@ -9034,7 +9034,7 @@ Knowledge augmentation 的收益取决于 policy 是否学会在合适状态获�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.160/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e16/)
+[官方论文](https://aclanthology.org/2026.acl-long.160/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e16/)
 
 #### Idea
 
@@ -9070,7 +9070,7 @@ Retriever 为提高 recall 返回多个 documents，却同时引入无关内容�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.474/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e51/)
+[官方论文](https://aclanthology.org/2026.acl-long.474/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e51/)
 
 #### Idea
 
@@ -9106,7 +9106,7 @@ OCR-Memory 将历史 trajectories 渲染为带 Set-of-Mark identifiers 的图片
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2085/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a80/)
+[官方论文](https://aclanthology.org/2026.acl-long.2085/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a80/)
 
 #### Idea
 
@@ -9142,7 +9142,7 @@ PolitNuggets 让 agent 从开放 web 重建政治人物的履历与 long-tail fa
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.467/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e48/)
+[官方论文](https://aclanthology.org/2026.acl-long.467/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e48/)
 
 #### Idea
 
@@ -9178,7 +9178,7 @@ Deep Search QA 同时存在长轨迹成本与 sparse outcome reward：早期策�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1705/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e201/)
+[官方论文](https://aclanthology.org/2026.acl-long.1705/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e201/)
 
 #### Idea
 
@@ -9214,7 +9214,7 @@ Agentic search 中，单篇文档的 relevance 需要放到累计 evidence set �
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.848/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e106/)
+[官方论文](https://aclanthology.org/2026.acl-long.848/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e106/)
 
 #### Idea
 
@@ -9250,7 +9250,7 @@ SearchGym 生成相互一致的 fictional knowledge graph、documents 和多跳 
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1276/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e153/)
+[官方论文](https://aclanthology.org/2026.acl-long.1276/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e153/)
 
 #### Idea
 
@@ -9286,7 +9286,7 @@ KbPO 用 parametric knowledge 与 retrieval quality 的组合决定 Agentic Sear
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1124/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e132/)
+[官方论文](https://aclanthology.org/2026.acl-long.1124/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e132/)
 
 #### Idea
 
@@ -9326,7 +9326,7 @@ WebAggregator 通过真实 web exploration 收集分散信息，再按 compositi
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.281/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a10/)
+[官方论文](https://aclanthology.org/2026.acl-long.281/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a10/)
 
 #### Idea
 
@@ -9364,7 +9364,7 @@ ACE-Router 训练能够读取当前 observation 与完整交互历史的候选�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.981/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e116/)
+[官方论文](https://aclanthology.org/2026.acl-long.981/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e116/)
 
 #### Idea
 
@@ -9400,7 +9400,7 @@ AgeMem把长期记忆LTM与短期上下文STM的管理统一为agent policy可�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.966/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a44/)
+[官方论文](https://aclanthology.org/2026.acl-long.966/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a44/)
 
 #### Idea
 
@@ -9436,7 +9436,7 @@ SUPO 把 context summarization 纳入代理自身的决策与 RL 优化，使同
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.838/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e104/)
+[官方论文](https://aclanthology.org/2026.acl-long.838/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e104/)
 
 #### Idea
 
@@ -9474,7 +9474,7 @@ Branch-and-Browse 将网页操作组织为带动态 subtasks 的 tree search，�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.584/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a32/)
+[官方论文](https://aclanthology.org/2026.acl-long.584/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a32/)
 
 #### Idea
 
@@ -9510,7 +9510,7 @@ CostBench把tool-use评测的目标从完成任务扩展为在可变成本及运
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2016/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a75/)
+[官方论文](https://aclanthology.org/2026.acl-long.2016/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a75/)
 
 #### Idea
 
@@ -9546,7 +9546,7 @@ EvoTool 在冻结 LLM 权重的条件下演化模块化 tool-use policy：用轨
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.87/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a1/)
+[官方论文](https://aclanthology.org/2026.acl-long.87/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a1/)
 
 #### Idea
 
@@ -9584,7 +9584,7 @@ GATE 将可复用程序工具组织为分层 Tool Graph，用 GraphRank 同时�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.370/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a16/)
+[官方论文](https://aclanthology.org/2026.acl-long.370/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a16/)
 
 #### Idea
 
@@ -9620,7 +9620,7 @@ Mem2ActBench将长期记忆评测从回答过去发生了什么，转向把未�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.952/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e113/)
+[官方论文](https://aclanthology.org/2026.acl-long.952/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e113/)
 
 #### Idea
 
@@ -9656,7 +9656,7 @@ Mem²Evolve 联合演化 Asset Memory 与 Experience Memory：前者存工具和
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.503/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e52/)
+[官方论文](https://aclanthology.org/2026.acl-long.503/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e52/)
 
 #### Idea
 
@@ -9694,7 +9694,7 @@ MALMAS 将 tabular feature generation 分成多种专门策略，并由 Router �
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1125/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a49/)
+[官方论文](https://aclanthology.org/2026.acl-long.1125/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a49/)
 
 #### Idea
 
@@ -9732,7 +9732,7 @@ SEARL联合学习agent policy与Tool Graph memory：将任务拆成可复用的M
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1573/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a62/)
+[官方论文](https://aclanthology.org/2026.acl-long.1573/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a62/)
 
 #### Idea
 
@@ -9768,7 +9768,7 @@ ToolScope 联合处理大工具库中的语义冗余和上下文容量：先通�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1614/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a65/)
+[官方论文](https://aclanthology.org/2026.acl-long.1614/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a65/)
 
 #### Idea
 
@@ -9806,7 +9806,7 @@ TPS-Bench 以复合任务测量 agent 是否既能挑对工具，又能按依赖
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.597/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e64/)
+[官方论文](https://aclanthology.org/2026.acl-long.597/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e64/)
 
 #### Idea
 
@@ -9842,7 +9842,7 @@ Plan quality 应通过有无计划的 paired execution 比较，并跨不同能�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.337/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a14/)
+[官方论文](https://aclanthology.org/2026.acl-long.337/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a14/)
 
 #### Idea
 
@@ -9878,7 +9878,7 @@ AgencyBench 将 Agent evaluation 组织为真实项目中的连续任务：agent
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.697/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e83/)
+[官方论文](https://aclanthology.org/2026.acl-long.697/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e83/)
 
 #### Idea
 
@@ -9914,7 +9914,7 @@ Repository grounding 将模糊的“修复正确位置”转成具体 classes、
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1062/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a48/)
+[官方论文](https://aclanthology.org/2026.acl-long.1062/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a48/)
 
 #### Idea
 
@@ -9950,7 +9950,7 @@ Agent alignment 需要判断行为链是否受真实 tool feedback 支撑，不�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1055/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e123/)
+[官方论文](https://aclanthology.org/2026.acl-long.1055/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e123/)
 
 #### Idea
 
@@ -9986,7 +9986,7 @@ Rollout 不仅提供 policy reward，也可以作为决定下一批训练内容�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.152/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a2/)
+[官方论文](https://aclanthology.org/2026.acl-long.152/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a2/)
 
 #### Idea
 
@@ -10022,7 +10022,7 @@ Context management 的价值不只在压缩 token，而在于为下一阶段提�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.335/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a13/)
+[官方论文](https://aclanthology.org/2026.acl-long.335/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a13/)
 
 #### Idea
 
@@ -10058,7 +10058,7 @@ DeepPlanning 构建 Travel Planning 与 Shopping Planning 两类可验证任务�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.754/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e94/)
+[官方论文](https://aclanthology.org/2026.acl-long.754/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e94/)
 
 #### Idea
 
@@ -10094,7 +10094,7 @@ EVA 用 quasi-symbolic abstractions 统一 reasoning、memory 与 meta-control�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1771/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e211/)
+[官方论文](https://aclanthology.org/2026.acl-long.1771/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e211/)
 
 #### Idea
 
@@ -10130,7 +10130,7 @@ EvoRoute 在 agent workflow 的每个 subtask 上动态选择 LLM backbone，用
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.27/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e5/)
+[官方论文](https://aclanthology.org/2026.acl-long.27/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e5/)
 
 #### Idea
 
@@ -10166,7 +10166,7 @@ Memory 的价值需要同时看记录自身是否可靠，以及它作为 demons
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.581/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e60/)
+[官方论文](https://aclanthology.org/2026.acl-long.581/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e60/)
 
 #### Idea
 
@@ -10202,7 +10202,7 @@ LLM-as-Scheduler（LAS）在现有 multi-agent workflow 上加入两级 cascade�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.576/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e59/)
+[官方论文](https://aclanthology.org/2026.acl-long.576/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e59/)
 
 #### Idea
 
@@ -10238,7 +10238,7 @@ Critique 的质量应由它对当前 policy 的修正效用定义，而不是只
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1252/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e149/)
+[官方论文](https://aclanthology.org/2026.acl-long.1252/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e149/)
 
 #### Idea
 
@@ -10274,7 +10274,7 @@ Context 压缩可以是可逆的 representation selection，而不必永久删�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1099/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d106/)
+[官方论文](https://aclanthology.org/2026.acl-long.1099/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d106/)
 
 #### Idea
 
@@ -10310,7 +10310,7 @@ Verifier 的质量体现在能否区分不同水平的 solutions，而非通过�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1574/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a63/)
+[官方论文](https://aclanthology.org/2026.acl-long.1574/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a63/)
 
 #### Idea
 
@@ -10346,7 +10346,7 @@ PRInTS 将 generative Process Reward Model 同时训练为 scorer 和 trajectory
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.832/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e102/)
+[官方论文](https://aclanthology.org/2026.acl-long.832/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e102/)
 
 #### Idea
 
@@ -10382,7 +10382,7 @@ Proactivity 需要同时检查 action alignment 和 readiness，早并不自动�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1519/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a61/)
+[官方论文](https://aclanthology.org/2026.acl-long.1519/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a61/)
 
 #### Idea
 
@@ -10418,7 +10418,7 @@ Domain guidance 解释任务应该怎样做，failure reflection 解释这一次
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1100/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e128/)
+[官方论文](https://aclanthology.org/2026.acl-long.1100/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e128/)
 
 #### Idea
 
@@ -10454,7 +10454,7 @@ SPARK 把 long-horizon agent RL 的 rollout 从互不共享的完整 chains 改�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1039/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e122/)
+[官方论文](https://aclanthology.org/2026.acl-long.1039/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e122/)
 
 #### Idea
 
@@ -10490,7 +10490,7 @@ Multi-agent 的主要收益可以来自显式保留不同 solution paths，而�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2036/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a76/)
+[官方论文](https://aclanthology.org/2026.acl-long.2036/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a76/)
 
 #### Idea
 
@@ -10530,7 +10530,7 @@ Parallel denoising 带来的 token generation 加速是否能转化为可靠的 
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c108/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c108/)
 
 #### Idea
 
@@ -10566,7 +10566,7 @@ Simulation readiness 应在 generation loop 中持续检查，而不是生成完
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_AwareVLN_Reasoning_with_Self-awareness_for_Vision-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c15/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_AwareVLN_Reasoning_with_Self-awareness_for_Vision-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c15/)
 
 #### Idea
 
@@ -10602,7 +10602,7 @@ AwareVLN 用同一 VLM 生成导航动作和结构化 self-aware reasoning，在
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Varghese_BridgeEQA_Virtual_Embodied_Agents_for_Real_Bridge_Inspections_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c19/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Varghese_BridgeEQA_Virtual_Embodied_Agents_for_Real_Bridge_Inspections_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c19/)
 
 #### Idea
 
@@ -10638,7 +10638,7 @@ BridgeEQA 用真实桥梁巡检报告构造需综合多视角证据的 embodied 
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_Context-Nav_Context-Driven_Exploration_and_Viewpoint-Aware_3D_Spatial_Reasoning_for_Instance_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c23/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_Context-Nav_Context-Driven_Exploration_and_Viewpoint-Aware_3D_Spatial_Reasoning_for_Instance_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c23/)
 
 #### Idea
 
@@ -10674,7 +10674,7 @@ Instance navigation 不能只找到任意同类物体。已有方法常把长描
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Counterfactual_VLA_Self-Reflective_Vision-Language-Action_Model_with_Adaptive_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c24/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Counterfactual_VLA_Self-Reflective_Vision-Language-Action_Model_with_Adaptive_Reasoning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c24/)
 
 #### Idea
 
@@ -10710,7 +10710,7 @@ CF-VLA 在 autonomous driving VLA 内部加入 meta-actions → counterfactual r
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xin_DecoVLN_Decoupling_Observation_Reasoning_and_Correction_for_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c28/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xin_DecoVLN_Decoupling_Observation_Reasoning_and_Correction_for_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c28/)
 
 #### Idea
 
@@ -10746,7 +10746,7 @@ Stop-and-Think 导航在动作期间缺少连续感知，可能漏掉关键线�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Experience_Transfer_for_Multimodal_LLM_Agents_in_Minecraft_Game_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c41/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Experience_Transfer_for_Multimodal_LLM_Agents_in_Minecraft_Game_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c41/)
 
 #### Idea
 
@@ -10782,7 +10782,7 @@ Echo 将 Minecraft agent 的记忆从被动存放旧轨迹，改成主动寻找�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c42/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c42/)
 
 #### Idea
 
@@ -10818,7 +10818,7 @@ Text-only navigation CoT 常把观察压成 caption，丢失视觉空间信息�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_History_to_Future_Evolving_Agent_with_Experience_and_Thought_for_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c58/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_History_to_Future_Evolving_Agent_with_Experience_and_Thought_for_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c58/)
 
 #### Idea
 
@@ -10854,7 +10854,7 @@ EvoNav 为 zero-shot VLN-CE 联合使用 Future Chain-of-Thought（F-CoT）与 H
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindPower_Enabling_Theory-of-Mind_Reasoning_in_VLM-based_Embodied_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c78/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindPower_Enabling_Theory-of-Mind_Reasoning_in_VLM-based_Embodied_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c78/)
 
 #### Idea
 
@@ -10890,7 +10890,7 @@ MindPower 把 Theory of Mind 从判断故事人物信念的 QA，扩展为 robot
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c84/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c84/)
 
 #### Idea
 
@@ -10926,7 +10926,7 @@ NitroGen 从公开 gameplay video 中的 controller overlays 自动恢复玩家 
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_ProFocus_Proactive_Perception_and_Focused_Reasoning_in_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c89/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_ProFocus_Proactive_Perception_and_Focused_Reasoning_in_Vision-and-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c89/)
 
 #### Idea
 
@@ -10962,7 +10962,7 @@ ProFocus 在 training-free VLN 中把主动视觉取证和历史候选筛选联�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Progress-Think_Semantic_Progress_Reasoning_for_Vision-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c92/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Progress-Think_Semantic_Progress_Reasoning_for_Vision-Language_Navigation_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c92/)
 
 #### Idea
 
@@ -10998,7 +10998,7 @@ Progress-Think 为 VLN 显式预测“已经完成的指令语义”，再以该
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Recurrent_Reasoning_with_Vision-Language_Models_for_Estimating_Long-Horizon_Embodied_Task_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c101/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Recurrent_Reasoning_with_Vision-Language_Models_for_Estimating_Long-Horizon_Embodied_Task_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c101/)
 
 #### Idea
 
@@ -11034,7 +11034,7 @@ GVL、ROVER 等主要利用视频理解和长 context，未充分处理多子任
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RoboAgent_Chaining_Basic_Capabilities_for_Embodied_Task_Planning_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c107/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RoboAgent_Chaining_Basic_Capabilities_for_Embodied_Task_Planning_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c107/)
 
 #### Idea
 
@@ -11070,7 +11070,7 @@ RoboAgent 将 embodied task planning 分解为 scheduler 调用五种基础 visi
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Thinking_in_360deg_Humanoid_Visual_Search_in_the_Wild_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c135/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Thinking_in_360deg_Humanoid_Visual_Search_in_the_Wild_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c135/)
 
 #### Idea
 
@@ -11106,7 +11106,7 @@ Humanoid Visual Search 把单张 360° panorama 变成可交互观察环境，�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Open_Environments_and_Instructions_General_Vision-Language_Navigation_via_Fast-Slow_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c139/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Open_Environments_and_Instructions_General_Vision-Language_Navigation_via_Fast-Slow_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c139/)
 
 #### Idea
 
@@ -11142,7 +11142,7 @@ slow4fast-VLN 将快速 DUET navigation policy 与 LLM 慢反思连接起来。F
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.611/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d62/)
+[官方论文](https://aclanthology.org/2026.acl-long.611/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d62/)
 
 #### Idea
 
@@ -11180,7 +11180,7 @@ ALDEN 将长视觉文档问答改成可训练的多轮导航：VLM 在 semantic 
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1870/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e219/)
+[官方论文](https://aclanthology.org/2026.acl-long.1870/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e219/)
 
 #### Idea
 
@@ -11216,7 +11216,7 @@ Embodied task 的执行需要精细几何信息，但纯语言推理容易把像
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.595/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e63/)
+[官方论文](https://aclanthology.org/2026.acl-long.595/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e63/)
 
 #### Idea
 
@@ -11254,7 +11254,7 @@ SkillNav 将 VLN 政策拆成五个 skill-specific DUET 专家，并用无需训
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.641/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e71/)
+[官方论文](https://aclanthology.org/2026.acl-long.641/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e71/)
 
 #### Idea
 
@@ -11290,7 +11290,7 @@ FAMER面向重复的家庭协助交互，通过跨episode的goal-relevant memory
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1306/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e159/)
+[官方论文](https://aclanthology.org/2026.acl-long.1306/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e159/)
 
 #### Idea
 
@@ -11326,7 +11326,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1363/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e167/)
+[官方论文](https://aclanthology.org/2026.acl-long.1363/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e167/)
 
 #### Idea
 
@@ -11364,7 +11364,7 @@ DEFT 用共享 VLN backbone 的双 head 联合解释黑盒导航 Agent：Mask He
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1910/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e223/)
+[官方论文](https://aclanthology.org/2026.acl-long.1910/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e223/)
 
 #### Idea
 
@@ -11400,7 +11400,7 @@ simulator metadata可提供物体容纳关系与物理可行性，保证基本�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.646/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e73/)
+[官方论文](https://aclanthology.org/2026.acl-long.646/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e73/)
 
 #### Idea
 
@@ -11436,7 +11436,7 @@ Mango 在实际导航前构建网站的有限全局视图，主动选择更合�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1349/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e165/)
+[官方论文](https://aclanthology.org/2026.acl-long.1349/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e165/)
 
 #### Idea
 
@@ -11474,7 +11474,7 @@ MARS-RA 将多 Agent credit assignment 转为相对比较和 rank aggregation：
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.827/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e101/)
+[官方论文](https://aclanthology.org/2026.acl-long.827/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e101/)
 
 #### Idea
 
@@ -11510,7 +11510,7 @@ IMPLEMENT用可学习的symbolic world model支撑冻结LLM planner在测试时�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1822/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e216/)
+[官方论文](https://aclanthology.org/2026.acl-long.1822/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e216/)
 
 #### Idea
 
@@ -11546,7 +11546,7 @@ embodied planning 的在线 RL 需要昂贵的视觉模拟与多步环境调用�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1863/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d188/)
+[官方论文](https://aclanthology.org/2026.acl-long.1863/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d188/)
 
 #### Idea
 
@@ -11584,7 +11584,7 @@ TT-VLA 在一个部署 episode 内持续更新 VLA：用预训练 progress estim
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1060/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e125/)
+[官方论文](https://aclanthology.org/2026.acl-long.1060/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e125/)
 
 #### Idea
 
@@ -11620,7 +11620,7 @@ PEAP构建同时需要视觉、背景声音和文本任务描述的主动具身�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1300/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e158/)
+[官方论文](https://aclanthology.org/2026.acl-long.1300/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e158/)
 
 #### Idea
 
@@ -11660,7 +11660,7 @@ VLN-MME 用可互换的 Model、Agent、Task 模块和预渲染导航资产，�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c7/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c7/)
 
 #### Idea
 
@@ -11696,7 +11696,7 @@ Agent 的推理和泛化能力也可能被污染轨迹学成不良行为规则�
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c3/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c3/)
 
 #### Idea
 
@@ -11732,7 +11732,7 @@ AGENTSAFE 将 embodied agent 的危险指令测试分成可交互 SAFE-THOR sand
 
 CVPR 2026 · Main · 扩展相关
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_LaSM_Layer-wise_Scaling_Mechanism_for_Defending_Pop-up_Attack_on_GUI_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c66/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_LaSM_Layer-wise_Scaling_Mechanism_for_Defending_Pop-up_Attack_on_GUI_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c66/)
 
 #### Idea
 
@@ -11768,7 +11768,7 @@ Prompt alerts 对与用户任务语义相近的 inductive pop-ups 作用有限�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.108/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d11/)
+[官方论文](https://aclanthology.org/2026.acl-long.108/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d11/)
 
 #### Idea
 
@@ -11804,7 +11804,7 @@ CodeHacker 面向具体竞赛程序生成合法反例，先校准输入 Validato
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.330/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a11/)
+[官方论文](https://aclanthology.org/2026.acl-long.330/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a11/)
 
 #### Idea
 
@@ -11842,7 +11842,7 @@ Evo-Attacker 将针对 LLM multi-agent systems 的 tool-return 安全测试建�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1531/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d150/)
+[官方论文](https://aclanthology.org/2026.acl-long.1531/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d150/)
 
 #### Idea
 
@@ -11878,7 +11878,7 @@ RedCoder 把 Code LLM 的安全评估从静态单轮提示扩展为可随回答�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1501/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a60/)
+[官方论文](https://aclanthology.org/2026.acl-long.1501/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a60/)
 
 #### Idea
 
@@ -11914,7 +11914,7 @@ SafeAgent 通过自动风险模拟生成安全对齐数据：先构造容易诱�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.522/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a26/)
+[官方论文](https://aclanthology.org/2026.acl-long.522/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a26/)
 
 #### Idea
 
@@ -11952,7 +11952,7 @@ SafeMCP 将 agent 安全控制放到 MCP server 侧，在动作执行前预测�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.443/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a19/)
+[官方论文](https://aclanthology.org/2026.acl-long.443/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a19/)
 
 #### Idea
 
@@ -11988,7 +11988,7 @@ VIGIL 用 verify-before-commit 保护 tool-using agent：从可信用户请求�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.573/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a31/)
+[官方论文](https://aclanthology.org/2026.acl-long.573/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a31/)
 
 #### Idea
 
@@ -12024,7 +12024,7 @@ planning层常存在多个可接受行为，可以在保持每步边际选择概
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1009/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e117/)
+[官方论文](https://aclanthology.org/2026.acl-long.1009/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e117/)
 
 #### Idea
 
@@ -12060,7 +12060,7 @@ WebDecept 通过可配置、状态触发的 frontend intervention，把常见电
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1577/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e192/)
+[官方论文](https://aclanthology.org/2026.acl-long.1577/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e192/)
 
 #### Idea
 
@@ -12098,7 +12098,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2106/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e241/)
+[官方论文](https://aclanthology.org/2026.acl-long.2106/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e241/)
 
 #### Idea
 
@@ -12134,7 +12134,7 @@ CUAs同时读取多模态环境、维护memory并实际操作系统，风险不�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.431/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e42/)
+[官方论文](https://aclanthology.org/2026.acl-long.431/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e42/)
 
 #### Idea
 
@@ -12170,7 +12170,7 @@ OS-Sentinel 将确定性 system-state checks 与 VLM contextual judgment 结合�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1720/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e204/)
+[官方论文](https://aclanthology.org/2026.acl-long.1720/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e204/)
 
 #### Idea
 
@@ -12208,7 +12208,7 @@ RISK 将电商风险信息检索的真实浏览流程组织为专用数据、ben
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1107/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e131/)
+[官方论文](https://aclanthology.org/2026.acl-long.1107/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e131/)
 
 #### Idea
 
@@ -12244,7 +12244,7 @@ SecureVibeBench重建真实漏洞最初被引入时的开发场景，让coding a
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1197/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e143/)
+[官方论文](https://aclanthology.org/2026.acl-long.1197/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e143/)
 
 #### Idea
 
@@ -12280,7 +12280,7 @@ JailAgent 研究保留原始用户 prompt、改动 agent memory/retrieval 与候
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1442/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a57/)
+[官方论文](https://aclanthology.org/2026.acl-long.1442/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a57/)
 
 #### Idea
 
@@ -12318,7 +12318,7 @@ TAMAS 为多 Agent 系统建立跨 prompt、environment 与 compromised-agent �
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.954/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e114/)
+[官方论文](https://aclanthology.org/2026.acl-long.954/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e114/)
 
 #### Idea
 
@@ -12354,7 +12354,7 @@ Visual Inception 将多模态 agent 的攻击面从当前输入扩展到长期�
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.1775/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e212/)
+[官方论文](https://aclanthology.org/2026.acl-long.1775/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e212/)
 
 #### Idea
 
@@ -12390,7 +12390,7 @@ web agents 的研究多关注最终任务完成，对额外 latency、token usag
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.521/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d53/)
+[官方论文](https://aclanthology.org/2026.acl-long.521/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d53/)
 
 #### Idea
 
@@ -12432,7 +12432,7 @@ XOXO 研究 coding assistant 自动收集跨来源代码上下文时的推理期
 
 CVPR 2026 · Main · 直接工具使用
 
-[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Simple_Agents_Outperform_Experts_in_Biomedical_Imaging_Workflow_Optimization_CVPR_2026_paper.html) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/c125/)
+[官方论文](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Simple_Agents_Outperform_Experts_in_Biomedical_Imaging_Workflow_Optimization_CVPR_2026_paper.html) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/c125/)
 
 #### Idea
 
@@ -12468,7 +12468,7 @@ CVPR 2026 · Main · 直接工具使用
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1347/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a56/)
+[官方论文](https://aclanthology.org/2026.acl-long.1347/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a56/)
 
 #### Idea
 
@@ -12504,7 +12504,7 @@ TravelBench把旅行agent评测扩展到真实用户的地点发现、导航、�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1981/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e227/)
+[官方论文](https://aclanthology.org/2026.acl-long.1981/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e227/)
 
 #### Idea
 
@@ -12540,7 +12540,7 @@ BioProAgent 把科学协议生成改为由 deterministic finite-state machine �
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2138/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a81/)
+[官方论文](https://aclanthology.org/2026.acl-long.2138/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a81/)
 
 #### Idea
 
@@ -12578,7 +12578,7 @@ BioTool 为 biomedical tool calling 构建可微调数据，覆盖 NCBI、Ensemb
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.265/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d29/)
+[官方论文](https://aclanthology.org/2026.acl-long.265/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d29/)
 
 #### Idea
 
@@ -12614,7 +12614,7 @@ FinSight用Code Agent with Variable Memory将财务数据、工具和其他agent
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1967/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a74/)
+[官方论文](https://aclanthology.org/2026.acl-long.1967/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a74/)
 
 #### Idea
 
@@ -12650,7 +12650,7 @@ GCA 将 Gulf Cooperation Council 六国的气候知识、时序环境图和可�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.592/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a33/)
+[官方论文](https://aclanthology.org/2026.acl-long.592/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a33/)
 
 #### Idea
 
@@ -12688,7 +12688,7 @@ PFUA 将蛋白功能问答的推理与领域工具交错：LLM 分解问题、�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.221/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a5/)
+[官方论文](https://aclanthology.org/2026.acl-long.221/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a5/)
 
 #### Idea
 
@@ -12724,7 +12724,7 @@ MedMCP-Calc把medical calculator评测从给定病历和公式的计算题，扩
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.2024/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e233/)
+[官方论文](https://aclanthology.org/2026.acl-long.2024/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e233/)
 
 #### Idea
 
@@ -12760,7 +12760,7 @@ LLM 分子优化在有限 oracle budget 下容易反复尝试无效编辑，单�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1563/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e191/)
+[官方论文](https://aclanthology.org/2026.acl-long.1563/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e191/)
 
 #### Idea
 
@@ -12798,7 +12798,7 @@ MTSQL-R1 将 multi-turn Text-to-SQL 改写为在数据库与持久 dialogue memo
 
 ACL 2026 · Short · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-short.48/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e254/)
+[官方论文](https://aclanthology.org/2026.acl-short.48/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e254/)
 
 #### Idea
 
@@ -12834,7 +12834,7 @@ PExA将复杂Text-to-SQL视为收集语义测试证据后再合成完整查询�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.402/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e39/)
+[官方论文](https://aclanthology.org/2026.acl-long.402/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e39/)
 
 #### Idea
 
@@ -12870,7 +12870,7 @@ QBridge 在自然语言问题与 SQL 之间加入 Gold Query：按 SQL clause �
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1242/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/a53/)
+[官方论文](https://aclanthology.org/2026.acl-long.1242/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/a53/)
 
 #### Idea
 
@@ -12908,7 +12908,7 @@ ReCoQA 将房地产问答组织为跨结构化房产数据与地图工具的 ben
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1647/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e198/)
+[官方论文](https://aclanthology.org/2026.acl-long.1647/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e198/)
 
 #### Idea
 
@@ -12944,7 +12944,7 @@ ShopSimulator在中文商品环境中同时引入多轮需求澄清、长期个�
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1677/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/d168/)
+[官方论文](https://aclanthology.org/2026.acl-long.1677/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/d168/)
 
 #### Idea
 
@@ -12980,7 +12980,7 @@ single-pass SFT/RL 即使加强内部 reasoning，也不能利用数据库实际
 
 ACL 2026 · Long · 直接工具使用
 
-[官方论文](https://aclanthology.org/2026.acl-long.1556/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e190/)
+[官方论文](https://aclanthology.org/2026.acl-long.1556/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e190/)
 
 #### Idea
 
@@ -13018,7 +13018,7 @@ UniDataBench 评测从高层业务目标出发、联合 CSV、SQLite、NoSQL 与
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.2123/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e242/)
+[官方论文](https://aclanthology.org/2026.acl-long.2123/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e242/)
 
 #### Idea
 
@@ -13054,7 +13054,7 @@ ACL 2026 · Long · 扩展相关
 
 ACL 2026 · Long · 扩展相关
 
-[官方论文](https://aclanthology.org/2026.acl-long.471/) · [在线笔记](https://boran002.github.io/papers/agent-tool-use-2026/reading/e50/)
+[官方论文](https://aclanthology.org/2026.acl-long.471/) · [在线笔记](https://rivenzhang01.github.io/papers/agent-tool-use-2026/reading/e50/)
 
 #### Idea
 

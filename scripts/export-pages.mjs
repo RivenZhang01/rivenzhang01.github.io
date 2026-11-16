@@ -61,7 +61,7 @@ for (const [legacyPath, destination] of Object.entries(legacyRoutes)) {
   await mkdir('docs' + legacyPath, { recursive: true });
   await writeFile(
     'docs' + legacyPath + 'index.html',
-    `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${destination}"><link rel="canonical" href="https://boran002.github.io${destination}"><title>文献笔记已迁至 Paper</title></head><body><main><p>文献笔记已迁至 Paper。</p><a href="${destination}">打开文献笔记</a></main><script>location.replace(${JSON.stringify(destination)} + location.search + location.hash)</script></body></html>`,
+    `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${destination}"><link rel="canonical" href="https://rivenzhang01.github.io${destination}"><title>文献笔记已迁至 Paper</title></head><body><main><p>文献笔记已迁至 Paper。</p><a href="${destination}">打开文献笔记</a></main><script>location.replace(${JSON.stringify(destination)} + location.search + location.hash)</script></body></html>`,
   );
 }
 await cp(
@@ -83,12 +83,12 @@ await writeFile(
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     canonicalPaths
       .map(
-        (path) => `  <url><loc>https://boran002.github.io${path}</loc></url>`,
+        (path) => `  <url><loc>https://rivenzhang01.github.io${path}</loc></url>`,
       )
       .join('\n') +
     '\n</urlset>\n',
 );
-const dailyBase = 'https://boran002.github.io/papers/daily/';
+const dailyBase = 'https://rivenzhang01.github.io/papers/daily/';
 const feedItems = [];
 for (const day of dailyDates.slice(0, 30)) {
   const { papers } = JSON.parse(

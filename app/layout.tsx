@@ -5,7 +5,7 @@ import { AmbientScene } from '@/components/notebook/ambient-scene';
 import 'katex/dist/katex.min.css';
 import './globals.css';
 export const metadata: Metadata = {
-  metadataBase: new URL('https://boran002.github.io'),
+  metadataBase: new URL('https://rivenzhang01.github.io'),
   title: {
     default: 'Note, Blog & Paper',
     template: '%s · Note, Blog & Paper',
