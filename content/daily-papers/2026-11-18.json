@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-18",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2611.23155",
+      "version": 1,
+      "title": "TextSphere: Efficient Text-to-Image Generation via Shared Hyperspherical Alignment and Uniformity",
+      "topic": "creation",
+      "matched": [
+        "image generation",
+        "text-to-image generation"
+      ],
+      "excerpt": "To address this challenge, we propose TextSphere, an efficient text-to-image generative framework that extends Sphere Encoder with language conditioning and cross-modal alignment."
+    },
+    {
+      "id": "2611.22360",
+      "version": 1,
+      "title": "Can Vision-Language Models Truly Understand Images? A Benchmark Beyond Commonsense Bias",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "multimodal large language model",
+        "MLLM"
+      ],
+      "excerpt": "To address this limitation, we present ContraSense, a systematically constructed benchmark for evaluating faithful vision-language understanding."
+    },
+    {
+      "id": "2611.22577",
+      "version": 1,
+      "title": "Semantic-Guided Geometric Decoding for Token-Efficient Visual Grounding",
+      "topic": "perception",
+      "matched": [
+        "visual perception",
+        "visual grounding"
+      ],
+      "excerpt": "We introduce SemGeo, a token-efficient visual grounding framework that represents each instance with a single grid token for coarse localization."
+    },
+    {
+      "id": "2611.22755",
+      "version": 1,
+      "title": "Teaching What to Look For: Privileged Perception Questions for Agentic On-Policy Distillation in Video Captioning",
+      "topic": "understanding",
+      "matched": [
+        "video question answering",
+        "video captioning"
+      ],
+      "excerpt": "We propose Perception-Question On-Policy Distillation (PQ-OPD), which uses training-only Perception Questions (PQs) to guide active video perception."
+    },
+    {
+      "id": "2611.22472",
+      "version": 1,
+      "title": "Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "large vision-language model",
+        "VLM"
+      ],
+      "excerpt": "We propose PRUDENT, which first answers with about half the budget and spends the saved tokens on re-answering the disagreeing questions at twice the…"
+    }
+  ]
+}
