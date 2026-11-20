@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-20",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2611.25257",
+      "version": 1,
+      "title": "Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "VLM",
+        "multimodal LLM"
+      ],
+      "excerpt": "Can a frontier model repair a vision-language model (VLM) by rewriting its weights?"
+    },
+    {
+      "id": "2611.25722",
+      "version": 1,
+      "title": "DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding",
+      "topic": "perception",
+      "matched": [
+        "visual grounding",
+        "spatial reasoning"
+      ],
+      "excerpt": "3D visual grounding (3D-VG) is a task that bridges the natural language and 3D space, serving as a foundational capability for embodied intelligence and…"
+    },
+    {
+      "id": "2611.26098",
+      "version": 1,
+      "title": "Frequency-Synchronized Boundary Coupling for Training-Free Multi-Prompt Long Video Generation",
+      "topic": "creation",
+      "matched": [
+        "video generation",
+        "text-to-video generation"
+      ],
+      "excerpt": "To address this problem, we propose FreqSync, a training-free framework that formulates prompt transitions as frequency-selective boundary coupling."
+    },
+    {
+      "id": "2611.26120",
+      "version": 1,
+      "title": "Better Retrieval, Not Better Binding: Pretraining Exposure in Egocentric Video Retrieval",
+      "topic": "understanding",
+      "matched": [
+        "video understanding",
+        "video retrieval"
+      ],
+      "excerpt": "In this work, we introduce Ego-ExBind, a compositional diagnostic protocol for analyzing pretraining exposure and verb-noun binding in egocentric video-text retrieval."
+    },
+    {
+      "id": "2611.25868",
+      "version": 1,
+      "title": "Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding",
+      "topic": "harness",
+      "matched": [
+        "tool orchestration"
+      ],
+      "excerpt": "Echoing the fast-slow dichotomy of human cognition, we propose StarTV-Agent, which combines policy learning with experience evolution to support adaptive reasoning when needed and…"
+    }
+  ]
+}
