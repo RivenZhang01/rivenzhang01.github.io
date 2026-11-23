@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-23",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2611.27128",
+      "version": 1,
+      "title": "Analyzing Multi-Layer Visual Representations of Large Vision-Language Models for Anomaly Detection",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "large vision-language model",
+        "LVLM"
+      ],
+      "excerpt": "In this paper, we analyze multi-layer visual representations in large vision-language models (LVLMs) and examine the effectiveness of layer-wise features and multi-layer fusion for…"
+    },
+    {
+      "id": "2611.27381",
+      "version": 1,
+      "title": "VMSA: Video Memory Skill Agent for Long Video Understanding",
+      "topic": "understanding",
+      "matched": [
+        "video understanding",
+        "video question answering"
+      ],
+      "excerpt": "To address these challenges, we propose Video Memory Skill Agent (VMSA), a framework that jointly designs structured video memories and memory skills for long-video…"
+    },
+    {
+      "id": "2611.26787",
+      "version": 1,
+      "title": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning",
+      "topic": "perception",
+      "matched": [
+        "spatial reasoning"
+      ],
+      "excerpt": "We introduce FARON (Fully Automated Reasoning Over spatial relatioNs), a framework that executes spatial queries to provide both execution-grounded reasoning supervision and verifiable outcome…"
+    },
+    {
+      "id": "2611.26907",
+      "version": 1,
+      "title": "A High-Compression Transformer VAE for Efficient and Controllable 3D Medical Image Generation with Diffusion Transformers",
+      "topic": "creation",
+      "matched": [
+        "image generation"
+      ],
+      "excerpt": "Many medical image processing tasks, such as completing missing regions or correcting acquisition artifacts, can be cast as volumetric generation conditioned on observations of…"
+    },
+    {
+      "id": "2611.27070",
+      "version": 1,
+      "title": "$R^2$: Recognizing and Reducing Redundant Visual Tool Use",
+      "topic": "harness",
+      "matched": [
+        "visual tool use"
+      ],
+      "excerpt": "We present $R^2$, a framework that recognizes and reduces redundant visual tool use in vision-language models."
+    }
+  ]
+}
