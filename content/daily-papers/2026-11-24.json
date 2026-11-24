@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-24",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2611.28116",
+      "version": 1,
+      "title": "Is It the Agent or the Retry? Separating Selection from Agency in Text-to-Image Generation",
+      "topic": "creation",
+      "matched": [
+        "image generation",
+        "text-to-image generation"
+      ],
+      "excerpt": "Agentic text-to-image systems wrap generators in loops of planning, routing, verification and refinement, and report large gains on compositional benchmarks, almost always relative to…"
+    },
+    {
+      "id": "2611.28135",
+      "version": 1,
+      "title": "Beyond Output Suppression: Mitigating Privacy Risks in LVLMs via Visual Intrinsic Privacy Erasure",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "large vision-language model",
+        "LVLM"
+      ],
+      "excerpt": "To address this problem, we propose Visual Intrinsic Privacy Erasure (VIPE), which targets privacy-related visual representations to weaken the model's ability to perceive sensitive…"
+    },
+    {
+      "id": "2611.28295",
+      "version": 1,
+      "title": "GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction",
+      "topic": "understanding",
+      "matched": [
+        "multimodal retrieval",
+        "multimodal RAG"
+      ],
+      "excerpt": "We propose GERF, a Graph-based Evidence Retrieval Framework for token-efficient, schema-guided multimodal scientific IE."
+    },
+    {
+      "id": "2611.28129",
+      "version": 1,
+      "title": "Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks",
+      "topic": "perception",
+      "matched": [
+        "multimodal perception"
+      ],
+      "excerpt": "Cities are sensed by many platforms at once: on-board cameras, LiDAR and radar on autonomous vehicles, roadside units at intersections, drones and satellites overhead…"
+    },
+    {
+      "id": "2611.28558",
+      "version": 1,
+      "title": "From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use",
+      "topic": "harness",
+      "matched": [
+        "visual tool use"
+      ],
+      "excerpt": "We propose AOVO, a data-centric framework that enables MLLMs to learn effective tool use through perception attribution and policy-adaptive data sampling (PADS), without introducing…"
+    }
+  ]
+}
