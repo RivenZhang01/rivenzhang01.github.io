@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2612.02684",
+      "version": 1,
+      "title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
+      "topic": "creation",
+      "matched": [
+        "video generation",
+        "text-to-video generation"
+      ],
+      "excerpt": "In this work, we propose LogicDirector, a test-time guidance framework that enforces temporal composition through executable logical specifications."
+    },
+    {
+      "id": "2612.03972",
+      "version": 1,
+      "title": "The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "multimodal large language model",
+        "VLM",
+        "multimodal LLM"
+      ],
+      "excerpt": "CT-SpatialVQA showed that eight 3D medical vision-language models (VLMs) answer at most 44% of 9,077 spatial questions about chest CT."
+    },
+    {
+      "id": "2612.03476",
+      "version": 1,
+      "title": "Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking",
+      "topic": "understanding",
+      "matched": [
+        "cross-modal retrieval",
+        "reranking"
+      ],
+      "excerpt": "We propose a retrieval-reranking solution based on multimodal foundation models such as VLMs and multimodal LLMs, and utilizing multiple levels of textual granularity."
+    },
+    {
+      "id": "2612.02686",
+      "version": 1,
+      "title": "QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding",
+      "topic": "perception",
+      "matched": [
+        "temporal grounding"
+      ],
+      "excerpt": "We propose QUOTE, a parameter-free Query-Anchored Unbalanced Optimal Transport compressor integrated into standard projector and LoRA fine-tuning."
+    },
+    {
+      "id": "2612.03512",
+      "version": 1,
+      "title": "The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
+      "topic": "creation",
+      "matched": [
+        "video generation",
+        "text-to-video generation"
+      ],
+      "excerpt": "To further address the challenge, we propose Transition-aware Semantic Bias Detection (TSBD), a lightweight, embedding-based screening method that identifies potential risks by quantifying harmful…"
+    }
+  ]
+}
