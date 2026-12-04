@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2612.06311",
+      "version": 1,
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "topic": "creation",
+      "matched": [
+        "image generation",
+        "text-to-image generation",
+        "instruction-based editing"
+      ],
+      "excerpt": "To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from…"
+    },
+    {
+      "id": "2612.04517",
+      "version": 1,
+      "title": "When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs",
+      "topic": "vlm",
+      "matched": [
+        "multimodal large language model",
+        "MLLM",
+        "multimodal LLM"
+      ],
+      "excerpt": "While Multimodal Large Language Models (MLLMs) exhibit remarkable capabilities, they remain prone to hallucinating nonexistent objects when describing visual scenes."
+    },
+    {
+      "id": "2612.04601",
+      "version": 1,
+      "title": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+      "topic": "understanding",
+      "matched": [
+        "multimodal retrieval",
+        "multimodal embedding"
+      ],
+      "excerpt": "Reasoning embedders generate a chain of thought before producing a multimodal embedding, and report gains on benchmarks such as MMEB-V2 and RMIR at a…"
+    },
+    {
+      "id": "2612.05871",
+      "version": 1,
+      "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
+      "topic": "perception",
+      "matched": [
+        "visual grounding",
+        "spatial reasoning"
+      ],
+      "excerpt": "We present GenesisPi, 4B, 9B, and 27B embodied spatial reasoning models built on Qwen3.5."
+    },
+    {
+      "id": "2612.05205",
+      "version": 1,
+      "title": "CamAct: From Personal Visual Memories to Actions",
+      "topic": "harness",
+      "matched": [
+        "agent harness"
+      ],
+      "excerpt": "To answer this question, we introduce CamAct, a benchmark for agents that work with personal photo albums."
+    }
+  ]
+}
