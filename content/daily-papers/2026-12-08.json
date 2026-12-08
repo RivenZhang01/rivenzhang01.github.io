@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "source": "https://rss.arxiv.org/rss/cs.CV+cs.MM+cs.CL+cs.IR+cs.AI+cs.HC+cs.RO",
+  "papers": [
+    {
+      "id": "2612.11496",
+      "version": 1,
+      "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
+      "topic": "vlm",
+      "matched": [
+        "vision-language model",
+        "large vision-language model",
+        "LVLM"
+      ],
+      "excerpt": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety…"
+    },
+    {
+      "id": "2612.08199",
+      "version": 1,
+      "title": "AVANT: Agentic Audio-Video Editing with Attention Control",
+      "topic": "creation",
+      "matched": [
+        "video editing",
+        "video generation"
+      ],
+      "excerpt": "In this work, we propose AVANT, a training-free agentic framework for instruction-guided joint audio-video editing."
+    },
+    {
+      "id": "2612.10902",
+      "version": 1,
+      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+      "topic": "understanding",
+      "matched": [
+        "video question answering",
+        "video captioning"
+      ],
+      "excerpt": "To bridge this gap, we introduce LongAVCap-Bench, a benchmark comprising 260 long audio-visual videos (154.7 hours total, averaging 35.7 minutes) with human-verified checklists, evaluated…"
+    },
+    {
+      "id": "2612.08017",
+      "version": 1,
+      "title": "EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations",
+      "topic": "perception",
+      "matched": [
+        "visual grounding"
+      ],
+      "excerpt": "We introduce streaming egocentric 3D visual grounding, where an agent resolves referring expressions using only the partial observation history available at query time."
+    },
+    {
+      "id": "2612.08138",
+      "version": 1,
+      "title": "Why Looking Again Works: A Causal Audit of Training-Free Visual Tool Use",
+      "topic": "harness",
+      "matched": [
+        "visual tool use"
+      ],
+      "excerpt": "Our method is frozen replay: the planner's history up to its tool call is fixed, and only what the tool returns changes."
+    }
+  ]
+}
