@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     default: 'Note, Blog & Paper',
     template: '%s · Note, Blog & Paper',
   },
-  description: '学习记录、博客与论文笔记。',
+  description: '关于 Multimodal Agent 的学习笔记、实践与论文阅读。',
   alternates: { canonical: '/' },
   icons: { icon: '/favicon.svg' },
 };

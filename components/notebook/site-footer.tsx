@@ -4,7 +4,7 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div>
-        <p className="footer-title">学习 · 实践 · 阅读</p>
+        <p className="footer-title">Multimodal Agent</p>
         <p>Insight &amp; Method</p>
       </div>
       <nav aria-label="页脚导航">
@@ -28,7 +28,9 @@ export function SiteFooter() {
           </span>
           <span data-motion-label="">静态</span>
         </button>
-        <a href="https://github.com/RivenZhang01/rivenzhang01.github.io">GitHub ↗</a>
+        <a href="https://github.com/RivenZhang01/rivenzhang01.github.io">
+          GitHub
+        </a>
       </div>
     </footer>
   );

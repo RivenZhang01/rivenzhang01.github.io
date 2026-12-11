@@ -1,15 +1,15 @@
 export const sections = {
   notes: {
     title: 'Note',
-    description: '围绕一个主题持续整理概念、Insight 与 Method。',
+    description: '值得留下的概念、Insight 与 Method。',
   },
   blog: {
     title: 'Blog',
-    description: '围绕一次实践或一个问题，写清过程、证据与判断。',
+    description: '实验、实践，以及尚在形成中的想法。',
   },
   papers: {
     title: 'Paper',
-    description: '从原论文出发，记录问题、方法、实验与适用边界。',
+    description: '论文阅读与思考。',
   },
 } as const;
 

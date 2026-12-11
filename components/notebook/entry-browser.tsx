@@ -46,7 +46,7 @@ export function EntryBrowser({
             ))}
           </fieldset>
         ) : (
-          <h2 className="browse-title">全部内容</h2>
+          <h2 className="browse-title">浏览文章</h2>
         )}
         <label className="search-field">
           <span aria-hidden="true">⌕</span>
@@ -60,8 +60,8 @@ export function EntryBrowser({
         </label>
       </div>
       <div className="browse-summary">
-        <span aria-live="polite">{shown.length} 篇文章 / 专题</span>
-        <span>最近更新优先</span>
+        <span aria-live="polite">{shown.length} 条记录</span>
+        {entries.length > 1 && <span>最近更新优先</span>}
       </div>
       {shown.length ? (
         <EntryList entries={shown} showSection={!section} />
@@ -71,8 +71,14 @@ export function EntryBrowser({
           <p>
             {query
               ? '试试其他关键词，或清除筛选条件。'
-              : '这一栏还没有文章，可以先阅读其他栏目。'}
+              : '新的文章会放在这里，先逛逛其他栏目。'}
           </p>
+          {!query && entries.length === 0 && (
+            <div className="empty-links">
+              <a href="/notes/">阅读 Note</a>
+              <a href="/papers/">浏览 Paper</a>
+            </div>
+          )}
           {(query || filter !== (section ?? 'all')) && (
             <button
               type="button"

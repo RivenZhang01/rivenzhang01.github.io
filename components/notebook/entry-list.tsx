@@ -26,9 +26,6 @@ export function EntryList({
               <h3>{entry.title}</h3>
               {entry.description && <p>{entry.description}</p>}
             </div>
-            <span className="entry-arrow" aria-hidden="true">
-              ↗
-            </span>
           </a>
         </li>
       ))}

@@ -4,8 +4,6 @@ import MarkdownIt from 'markdown-it';
 import texmath from 'markdown-it-texmath';
 import katex from 'katex';
 import hljs from 'highlight.js';
-import { buildPaperCatalog } from './build-paper-catalog.mjs';
-await buildPaperCatalog();
 const md = new MarkdownIt({
   html: false,
   linkify: true,
@@ -118,4 +116,10 @@ await writeFile(
 );
 console.log(
   `Prepared ${entries.length} entries across Note, Blog and Paper, plus About. Drafts are excluded.`,
+);
+
+await mkdir('public/styles', { recursive: true });
+await writeFile(
+  'public/styles/site.css',
+  await readFile('app/globals.css', 'utf8'),
 );
