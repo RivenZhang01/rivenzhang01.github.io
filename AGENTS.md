@@ -17,4 +17,4 @@ The user cleared all old notes, paper catalogs and arXiv digests on 2026-12-11. 
 - Keep body text 18px desktop / 17px narrow and line-height 1.9. Navigation and labels must remain legible.
 - `app/globals.css` owns shared styling. Honor reduced motion and keyboard navigation. Inspect desktop and narrow layouts after changes.
 - Run `npm run check` before pushing. Review the source and generated diff.
-- GitHub Pages is currently disabled. `.github/workflows/pages.yml` checks main and PRs; deployment is conditional on `PUBLISH_PAGES=true`. Preserve visibility and hosting settings unless the user explicitly requests publication.
+- The user authorized making this repository Public and restoring GitHub Pages on 2026-12-11. Pages uses GitHub Actions; `.github/workflows/pages.yml` checks main and PRs, then deploys successful main builds. Keep publication enabled and verify the exact commit's deployment and live pages after pushing.
